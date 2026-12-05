@@ -1,0 +1,21 @@
+simulation,scenario,status,error,pp_h4,pp_h3,n_pairs
+1,shared_causal,ok,,1,0.999999999854921,6
+2,shared_causal,ok,,1,0.999999999993378,9
+3,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+4,shared_causal,ok,,1,1,9
+5,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+6,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+7,shared_causal,ok,,0.999999999999943,0.999999999999986,6
+8,shared_causal,ok,,1,0.999999988350268,6
+9,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+10,shared_causal,ok,,1,0.999999999450296,4
+1,distinct_causal,ok,,2.14842855738459e-21,1,6
+2,distinct_causal,ok,,0.029152378937284,0.999999877215324,6
+3,distinct_causal,ok,,1.25095168329634e-13,1,9
+4,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+5,distinct_causal,ok,,0.0184285922561976,0.422341626791935,3
+6,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+7,distinct_causal,ok,,2.00575529918722e-09,1,9
+8,distinct_causal,ok,,4.23295951153087e-07,1,12
+9,distinct_causal,ok,,1.13361318861208e-16,1,9
+10,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,

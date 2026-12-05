@@ -1,0 +1,59 @@
+{
+  "mapped_leads": 7,
+  "exact_rsid_mappings": 2,
+  "published_region_mappings": 4,
+  "nearest_within_500kb_mappings": 1,
+  "available_contrasts": 42,
+  "relation_counts": {
+    "migraine-predominant": 33,
+    "power-limited": 5,
+    "similar": 4
+  },
+  "tier_counts": {
+    "Tier 1": 4,
+    "Tier 3": 2,
+    "Tier 2": 1
+  },
+  "original_tier12_mapped": [
+    "L01",
+    "L02",
+    "L03",
+    "L06",
+    "L09",
+    "L17",
+    "L20"
+  ],
+  "original_tier12_retained": [
+    "L01",
+    "L02",
+    "L03",
+    "L06",
+    "L20"
+  ],
+  "original_tier12_changed_tier": [
+    "L09",
+    "L17"
+  ],
+  "original_tier12_unmapped": [
+    "L04",
+    "L05",
+    "L07",
+    "L08",
+    "L10",
+    "L11",
+    "L12",
+    "L14",
+    "L18",
+    "L19"
+  ],
+  "new_tier12": [],
+  "exact_variant_sensitivity": {
+    "available_contrasts": 12,
+    "mapped_leads": 2,
+    "relation_counts": {
+      "migraine-predominant": 11,
+      "power-limited": 1
+    }
+  },
+  "interpretation_boundary": "The full analysis substitutes published locus-level migraine effect magnitude from Hautakangas et al. while comparator effects remain FinnGen R12. It is not an allele-harmonised same-variant analysis for unmapped variants."
+}

@@ -8,6 +8,14 @@ dependencies:
   - r-base>=4.5
   - r-coloc>=5.2
   - r-susier>=0.14
+  - r-lavaan>=0.6
+  - r-jsonlite
+  - pip
   - bioconductor-rsamtools
   - bioconductor-genomicranges
   - bioconductor-variantannotation
+  - pip:
+      - ldsc==2.0.1
+
+# GenomicSEM 0.0.5 is installed from its official GitHub source.
+# See reports/ENVIRONMENT_MIGRATION_NOTES.md for the LDSC pandas 3 compatibility patch.

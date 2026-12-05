@@ -1,0 +1,18 @@
+{
+  "locus": "Synthetic 300-variant AR(0.7) LD matrix",
+  "variants": 300,
+  "shared_causal": {
+    "simulations": 10,
+    "estimable": 6,
+    "pp_h4_ge_0_8": 6,
+    "pp_h4_ge_0_5": 6,
+    "pp_h3_ge_0_8": 6
+  },
+  "distinct_causal": {
+    "simulations": 10,
+    "estimable": 7,
+    "pp_h4_ge_0_8": 0,
+    "pp_h4_ge_0_5": 0,
+    "pp_h3_ge_0_8": 6
+  }
+}

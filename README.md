@@ -3,8 +3,8 @@
 This repository contains the analysis code, aggregate result tables, reference
 metadata, and publication figures for:
 
-**Subtracting pain from migraine: comparator-adjusted regional prioritisation
-and molecular evidence de-escalation across a cross-pain genetic background**
+**Comparator-adjusted prioritisation of migraine targets: regional enrichment
+survives, molecular confirmation does not**
 
 ## Study summary
 
@@ -37,6 +37,22 @@ Key aggregate findings:
   low PIPs, the tissue relevance is uncertain, and no robust MR convergence was
   observed.
 - Five safety or toxicity records among 174 stopped studies.
+
+## Extended sensitivity analyses
+
+- Open Targets L2G mapped 19 primary leads to 17 FinnGen R12 migraine credible sets.
+- Four leads had a top L2G score above 0.80; six predicted leads changed from
+  the nearest-gene annotation.
+- Pairwise LDSC used 1,178,952 HapMap3 variants.
+- Migraine genetic correlations ranged from 0.461 with anxiety to 0.812 with
+  other headache.
+- A comparator-only GenomicSEM model attributed 54.3% of migraine genetic
+  variance to shared liability and 45.7% to a specific residual.
+- Seven primary leads mapped to the published Hautakangas 123-locus set; five
+  of the seven original Tier 1/2 regions remained Tier 1/2.
+- Synthetic `coloc.susie` calibration recovered high PP.H4 in all six estimable
+  shared-causal simulations and no high PP.H4 in seven estimable distinct-causal
+  simulations.
 
 ## Data sources
 
@@ -79,6 +95,13 @@ Rscript analysis/15_coloc_from_prepared.R
 Rscript analysis/20_extract_full_locus_inputs.R
 Rscript analysis/21_full_locus_coloc_susie.R
 python analysis/22_comparator_correlation_sensitivity.py
+python analysis/24_l2g_opentargets.py
+python analysis/25_hautakangas_beta_sensitivity.py
+python analysis/26_positive_control_coloc.py
+Rscript analysis/26_positive_control_coloc.R --iterations=10
+python analysis/27_prepare_ldsc_sumstats.py
+python analysis/28_ldsc_genetic_correlation.py
+Rscript analysis/29_genomic_sem_model.R
 python analysis/16_extended_evidence_summary.py
 Rscript analysis/07_publication_figures.R
 Rscript analysis/07b_revise_figure2.R
@@ -97,6 +120,7 @@ Included:
 - Analysis reports and evidence limitations
 - Figure source data and draw.io files
 - Tissue-wide eQTL, multi-instrument MR, and full-locus SuSiE coloc outputs
+- L2G, LDSC, GenomicSEM, Hautakangas effect, and positive-control sensitivity outputs
 
 Excluded:
 

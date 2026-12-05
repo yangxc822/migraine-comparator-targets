@@ -77,7 +77,7 @@ image(
   xlab = "",
   ylab = "",
   zlim = c(0, 12),
-  useRaster = TRUE
+  useRaster = FALSE
 )
 axis(
   1,

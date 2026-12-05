@@ -1,0 +1,26 @@
+{
+  "traits": ["Migraine", "Headache", "BackPain", "IBS", "Depression", "Anxiety", "BroadPain"],
+  "endpoint_codes": ["G6_MIGRAINE", "G6_HEADACHE", "M13_LOWBACKPAINORANDSCIATICA", "K11_IBS", "F5_DEPRESSIO", "F5_ALLANXIOUS", "PAIN"],
+  "scale": "observed scale; no liability conversion",
+  "ldsc_covariance": [
+    [0.03, 0.0186, 0.0172, 0.0123, 0.0161, 0.0134, 0.0281],
+    [0.0186, 0.0181, 0.0188, 0.012, 0.0161, 0.0143, 0.029],
+    [0.0172, 0.0188, 0.0288, 0.0113, 0.0179, 0.0132, 0.0376],
+    [0.0123, 0.012, 0.0113, 0.011, 0.0133, 0.0107, 0.0195],
+    [0.0161, 0.0161, 0.0179, 0.0133, 0.0381, 0.0288, 0.0268],
+    [0.0134, 0.0143, 0.0132, 0.0107, 0.0288, 0.0273, 0.0203],
+    [0.0281, 0.029, 0.0376, 0.0195, 0.0268, 0.0203, 0.0549]
+  ],
+  "model_fit": {
+    "chisq": 684.6058,
+    "df": 14,
+    "p_chisq": 4.9719e-137,
+    "AIC": 712.6058,
+    "CFI": 0.9045,
+    "SRMR": 0.0958
+  },
+  "migraine_shared_path": 0.737,
+  "migraine_variance_captured_by_shared_factor": 0.5431,
+  "migraine_specific_variance_fraction": 0.4569,
+  "interpretation_boundary": "The comparator-only shared factor was fitted with GenomicSEM using FinnGen R12 summary statistics and 1000G European LD scores. The migraine residual is a model-based specificity fraction, not a validated biological target or a causal decomposition."
+}

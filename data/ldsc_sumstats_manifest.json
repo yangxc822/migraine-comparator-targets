@@ -1,0 +1,47 @@
+{
+  "hm3_snps": 1187349,
+  "files": [
+    {
+      "phenocode": "G6_MIGRAINE",
+      "N": 401499,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\G6_MIGRAINE.sumstats.gz"
+    },
+    {
+      "phenocode": "G6_HEADACHE",
+      "N": 396355,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\G6_HEADACHE.sumstats.gz"
+    },
+    {
+      "phenocode": "M13_LOWBACKPAINORANDSCIATICA",
+      "N": 500348,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\M13_LOWBACKPAINORANDSCIATICA.sumstats.gz"
+    },
+    {
+      "phenocode": "K11_IBS",
+      "N": 407993,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\K11_IBS.sumstats.gz"
+    },
+    {
+      "phenocode": "F5_DEPRESSIO",
+      "N": 494164,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\F5_DEPRESSIO.sumstats.gz"
+    },
+    {
+      "phenocode": "F5_ALLANXIOUS",
+      "N": 480289,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\F5_ALLANXIOUS.sumstats.gz"
+    },
+    {
+      "phenocode": "PAIN",
+      "N": 499362,
+      "matched_hm3_snps": 1178952,
+      "output": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\ldsc\\PAIN.sumstats.gz"
+    }
+  ]
+}

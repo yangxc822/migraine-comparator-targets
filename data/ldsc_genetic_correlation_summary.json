@@ -1,0 +1,120 @@
+{
+  "phenotypes": [
+    "G6_MIGRAINE",
+    "G6_HEADACHE",
+    "M13_LOWBACKPAINORANDSCIATICA",
+    "K11_IBS",
+    "F5_DEPRESSIO",
+    "F5_ALLANXIOUS",
+    "PAIN"
+  ],
+  "labels": {
+    "G6_MIGRAINE": "Migraine",
+    "G6_HEADACHE": "Other headache",
+    "M13_LOWBACKPAINORANDSCIATICA": "Back pain",
+    "K11_IBS": "Irritable bowel syndrome",
+    "F5_DEPRESSIO": "Depression",
+    "F5_ALLANXIOUS": "Anxiety",
+    "PAIN": "Broad pain"
+  },
+  "pairs": 21,
+  "rg_range": [
+    0.4609,
+    0.9632
+  ],
+  "migraine_rg": [
+    {
+      "phenotype_1": "G6_MIGRAINE",
+      "phenotype_1_label": "Migraine",
+      "phenotype_2": "G6_HEADACHE",
+      "phenotype_2_label": "Other headache",
+      "rg": 0.8118,
+      "rg_se": 0.0389,
+      "rg_z": 20.8512,
+      "rg_p": 1.4869e-96,
+      "h2_phenotype_1": 0.0239,
+      "h2_se_phenotype_1": 0.0019,
+      "h2_phenotype_2": 0.0151,
+      "h2_se_phenotype_2": 0.0014
+    },
+    {
+      "phenotype_1": "G6_MIGRAINE",
+      "phenotype_1_label": "Migraine",
+      "phenotype_2": "M13_LOWBACKPAINORANDSCIATICA",
+      "phenotype_2_label": "Back pain",
+      "rg": 0.6188,
+      "rg_se": 0.0356,
+      "rg_z": 17.3869,
+      "rg_p": 1.0368e-67,
+      "h2_phenotype_1": 0.0239,
+      "h2_se_phenotype_1": 0.0019,
+      "h2_phenotype_2": 0.022,
+      "h2_se_phenotype_2": 0.0014
+    },
+    {
+      "phenotype_1": "G6_MIGRAINE",
+      "phenotype_1_label": "Migraine",
+      "phenotype_2": "K11_IBS",
+      "phenotype_2_label": "Irritable bowel syndrome",
+      "rg": 0.6782,
+      "rg_se": 0.0708,
+      "rg_z": 9.5727,
+      "rg_p": 1.0414e-21,
+      "h2_phenotype_1": 0.0239,
+      "h2_se_phenotype_1": 0.0019,
+      "h2_phenotype_2": 0.0092,
+      "h2_se_phenotype_2": 0.0011
+    },
+    {
+      "phenotype_1": "G6_MIGRAINE",
+      "phenotype_1_label": "Migraine",
+      "phenotype_2": "F5_DEPRESSIO",
+      "phenotype_2_label": "Depression",
+      "rg": 0.4763,
+      "rg_se": 0.0404,
+      "rg_z": 11.7917,
+      "rg_p": 4.3094e-32,
+      "h2_phenotype_1": 0.0239,
+      "h2_se_phenotype_1": 0.0019,
+      "h2_phenotype_2": 0.0317,
+      "h2_se_phenotype_2": 0.0019
+    },
+    {
+      "phenotype_1": "G6_MIGRAINE",
+      "phenotype_1_label": "Migraine",
+      "phenotype_2": "F5_ALLANXIOUS",
+      "phenotype_2_label": "Anxiety",
+      "rg": 0.4609,
+      "rg_se": 0.0417,
+      "rg_z": 11.0551,
+      "rg_p": 2.071e-28,
+      "h2_phenotype_1": 0.0239,
+      "h2_se_phenotype_1": 0.0019,
+      "h2_phenotype_2": 0.0222,
+      "h2_se_phenotype_2": 0.0016
+    },
+    {
+      "phenotype_1": "G6_MIGRAINE",
+      "phenotype_1_label": "Migraine",
+      "phenotype_2": "PAIN",
+      "phenotype_2_label": "Broad pain",
+      "rg": 0.7122,
+      "rg_se": 0.0321,
+      "rg_z": 22.1881,
+      "rg_p": 4.4793e-109,
+      "h2_phenotype_1": 0.0239,
+      "h2_se_phenotype_1": 0.0019,
+      "h2_phenotype_2": 0.0448,
+      "h2_se_phenotype_2": 0.0023
+    }
+  ],
+  "heritability": {
+    "G6_MIGRAINE": 0.0239,
+    "G6_HEADACHE": 0.0151,
+    "M13_LOWBACKPAINORANDSCIATICA": 0.022,
+    "K11_IBS": 0.0092,
+    "F5_DEPRESSIO": 0.0317,
+    "F5_ALLANXIOUS": 0.0222,
+    "PAIN": 0.0448
+  }
+}

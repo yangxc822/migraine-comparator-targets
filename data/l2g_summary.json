@@ -1,0 +1,22 @@
+{
+  "FinnGen_R12": {
+    "study_id": "FINNGEN_R12_G6_MIGRAINE",
+    "credible_sets_returned": 17,
+    "primary_leads_with_region_match": 19,
+    "top_l2g_above_0_8": 4,
+    "top_l2g_above_0_5": 8,
+    "top_l2g_matches_nearest_gene": 12
+  },
+  "Hautakangas_2022": {
+    "study_id": "GCST90102553",
+    "credible_sets_returned": 98,
+    "primary_leads_with_region_match": 6,
+    "top_l2g_above_0_8": 2,
+    "top_l2g_above_0_5": 4,
+    "top_l2g_matches_nearest_gene": 6
+  },
+  "cross_study": {
+    "leads_mapped_in_both": 6,
+    "same_top_l2g_target": 6
+  }
+}
