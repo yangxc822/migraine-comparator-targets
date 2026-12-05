@@ -3,8 +3,8 @@
 This repository contains the analysis code, aggregate result tables, reference
 metadata, and publication figures for:
 
-**Comparator-adjusted prioritisation of migraine targets: regional enrichment
-survives, molecular confirmation does not**
+**Separating regional specificity from target-level corroboration in migraine:
+a comparator-adjusted, multi-layer evidence analysis**
 
 ## Study summary
 
