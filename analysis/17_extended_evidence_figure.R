@@ -111,6 +111,8 @@ par(family = "sans", col.axis = soft$ink, col.lab = soft$ink)
 par(mar = c(5.0, 6.2, 3.5, 1.2))
 coverage <- as.data.frame.matrix(table(screen$gene, screen$tissue_role))
 coverage <- coverage[order(coverage[["priority"]], decreasing = TRUE), ]
+coverage_max <- max(rowSums(coverage))
+coverage_axis_max <- ceiling(coverage_max / 5) * 5
 barplot(
   t(as.matrix(coverage)),
   horiz = TRUE,
@@ -120,7 +122,13 @@ barplot(
   las = 1,
   cex.names = 0.86,
   xlab = "Tissue-specific eGene pairs",
-  axes = TRUE
+  xlim = c(0, coverage_axis_max),
+  axes = FALSE
+)
+axis(
+  1,
+  at = seq(0, coverage_axis_max, by = 5),
+  labels = seq(0, coverage_axis_max, by = 5)
 )
 legend(
   "topright",
