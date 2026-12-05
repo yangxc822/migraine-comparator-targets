@@ -123,7 +123,7 @@ barplot(
   axes = TRUE
 )
 legend(
-  "bottomright",
+  "topright",
   legend = c(
     "Brain, nerve, artery, pituitary, blood",
     "Other GTEx tissues"
@@ -291,7 +291,7 @@ mtext(
 )
 panel_label("C", 1.5)
 title(
-  main = "Full-locus SuSiE colocalization",
+  main = "Full-locus SuSiE colocalisation",
   line = 2.0,
   cex.main = 0.96,
   font.main = 2
