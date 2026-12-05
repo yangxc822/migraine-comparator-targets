@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" modified="2026-12-04T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="fig1-study-design" name="Figure 1 Study Design">
+    <mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Comparator-adjusted migraine target prioritisation" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="140" y="25" width="820" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="a1" value="FinnGen R12&lt;br&gt;11 endpoints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="210" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a2" value="Primary phenotype&lt;br&gt;G6_MIGRAINE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4E8CF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="445" y="120" width="210" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="a3" value="21 lead regions&lt;br&gt;2 MHC excluded" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DFE8D8;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="120" width="210" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="b1" value="6 comparators&lt;br&gt;headache, back pain, IBS,&lt;br&gt;depression, anxiety, broad pain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D8EBE8;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="285" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="b2" value="126 effect differences&lt;br&gt;direction aligned&lt;br&gt;FDR controlled" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="415" y="285" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="b3" value="Precision-qualified&lt;br&gt;specificity tiers" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0DFE2;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="285" width="270" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="e32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="a3" target="b3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="a1" target="b1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="b1" target="b2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="b2" target="b3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1" value="External direction&lt;br&gt;14 exact RSIDs&lt;br&gt;14/14 concordant" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D8EBE8;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="480" width="220" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2" value="Subtype and triptan checks&lt;br&gt;21/21 concordant each" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4E8CF;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="330" y="480" width="220" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3" value="cis-eQTL anchored MR&lt;br&gt;9 annotated genes&lt;br&gt;5 with instruments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="600" y="480" width="220" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="c4" value="Trial-stop audit&lt;br&gt;174 stopped studies&lt;br&gt;5 safety records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0DFE2;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="870" y="480" width="170" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="e43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="b3" target="c4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="out" value="Output: an exploratory target shortlist with explicit evidence gaps" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontFamily=Arial;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="660" width="610" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="eo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1" source="c2" target="out">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

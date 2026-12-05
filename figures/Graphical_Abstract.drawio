@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" modified="2026-12-04T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="graphical-abstract" name="Graphical Abstract">
+    <mxGraphModel dx="1500" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Subtracting shared pain from migraine genetics" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=27;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="150" y="25" width="900" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#B8B8B8;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="45" y="110" width="330" height="410" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1title" value="1. Define the comparison" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="65" y="125" width="290" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="mig" value="Clinical migraine&lt;br&gt;26,894 cases" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4E8CF;strokeColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="100" y="190" width="220" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="comp" value="6 cross-pain comparators&lt;br&gt;headache | back pain | IBS&lt;br&gt;depression | anxiety | broad pain" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D8EBE8;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="70" y="320" width="280" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="sub1" value="Effect difference&lt;br&gt;precision + FDR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=#000000;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="105" y="455" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#B8B8B8;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="435" y="110" width="330" height="410" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2title" value="2. Prioritise regions and genes" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="455" y="125" width="290" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="regions" value="126 contrasts&lt;br&gt;110 migraine-predominant&lt;br&gt;0 reverse-significant" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D8EBE8;strokeColor=#000000;fontFamily=Arial;fontSize=15;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="480" y="190" width="240" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="tiers" value="17 Tier 1 or Tier 2&lt;br&gt;of 19 non-MHC leads" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4E8CF;strokeColor=#000000;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="480" y="320" width="240" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="genes" value="9 protein-coding regions&lt;br&gt;5 with cis-eQTL instruments&lt;br&gt;no specificity contrast survives FDR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="465" y="425" width="270" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="panel3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#B8B8B8;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="825" y="110" width="330" height="410" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3title" value="3. Audit translation" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="845" y="125" width="290" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="cac" value="CACNA1A&lt;br&gt;Tier 1 | credible set 0.92&lt;br&gt;11 drug or clinical candidates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0DFE2;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="860" y="190" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="validate" value="External direction 14/14&lt;br&gt;aura 21/21&lt;br&gt;triptan 21/21" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D8EBE8;strokeColor=#000000;fontFamily=Arial;fontSize=15;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="870" y="315" width="240" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="trial" value="174 stopped trials&lt;br&gt;5 safety-linked&lt;br&gt;no concordant repurposing case" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=#000000;fontFamily=Arial;fontSize=14;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="860" y="425" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=3;" edge="1" parent="1" source="panel1" target="panel2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=3;" edge="1" parent="1" source="panel2" target="panel3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="bottom" value="Interpretation: comparator-adjusted genetics can narrow the candidate space, while experimental validation remains required" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="95" y="570" width="1010" height="65" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

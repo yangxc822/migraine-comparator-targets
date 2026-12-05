@@ -1,0 +1,27 @@
+{
+  "tissue_eqtl": {
+    "tissues_profiled": 43,
+    "gene_tissue_pairs": 147,
+    "multitool_gene_tissue_pairs": 31
+  },
+  "multitool_mr": {
+    "evaluable_pairs": 26,
+    "k2_pairs": 17,
+    "k3_or_more_pairs": 9,
+    "primary_ivw_p_lt_0_05": 5,
+    "primary_ivw_and_weighted_median_p_lt_0_05": 2,
+    "all_four_robust_criteria": 0,
+    "specificity_tests": 156,
+    "specificity_fdr_lt_0_05": 5
+  },
+  "colocalisation": {
+    "gene_tissue_tests": 17,
+    "method": "coloc.susie_full_locus",
+    "credible_set_pairs": 11,
+    "median_common_snps": 4356.0,
+    "pp_h4_ge_0_8": 1,
+    "pp_h4_ge_0_5": 1,
+    "eqtl_susie_converged": 17,
+    "finn_susie_converged": 17
+  }
+}

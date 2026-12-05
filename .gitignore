@@ -1,0 +1,45 @@
+# Large public source snapshots and local database extracts
+/data/raw/
+/data/processed/
+/data/cache/
+/data/full_locus/inputs/
+/data/full_locus/ld/
+/data/full_locus/logs/
+/tools/
+
+# Credentialed or local application state
+/.codex/
+/.docx_qa/
+/.docx_qa*/
+/.docx_qa_*_audit.json
+/.docx_qa_*_audit.txt
+/.docx_qa2/
+/.docx_qa3/
+/.docx_qa4/
+/.docx_qa5/
+/.lo_profile/
+/.lo_profile2/
+/.lo_profile3/
+/.lo_profile4/
+/.lo_profile5/
+/.lo_profile6/
+/.lo_profile*/
+/LibreOffice_26.8.3_Win_x86-64/
+/.qa_outline_revision/
+/outline_final/
+/outline_final2/
+**/__pycache__/
+*.part
+
+# Manuscript and submission files are not part of the public code repository
+*.docx
+*.pdf
+/outline_page-*.png
+/figures/test.png
+/*.tbi
+
+# Temporary graphics and operating-system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+scenario,rho_raw,migraine_predominant,similar,comparator_predominant,power_limited,tier1,tier2,tier1_or_tier2,tier3,shared,uncertain,tier12_retained_from_primary,tier12_lost_from_primary,tier12_added_vs_primary
+rho_0.00,0.0,110,11,0,5,10,7,17,2,0,0,17,0,0
+rho_0.25,0.25,112,9,0,5,11,7,18,1,0,0,17,0,1
+rho_0.50,0.5,112,9,0,5,11,7,18,1,0,0,17,0,1
+rho_0.75,0.75,115,6,0,5,13,6,19,0,0,0,17,0,2
+rho_0.95,0.95,117,4,0,5,15,4,19,0,0,0,17,0,2

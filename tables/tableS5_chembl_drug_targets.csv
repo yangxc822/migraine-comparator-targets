@@ -1,0 +1,16 @@
+pref_name,chembl_id,max_phase,target_name,action_type,mechanism_of_action,expected_target
+TELCAGEPANT,CHEMBL236593,3,Calcitonin gene-related peptide type 1 receptor,ANTAGONIST,Calcitonin gene-related peptide type 1 receptor antagonist,CALCRL/RAMP1
+RASEGLURANT,CHEMBL3545036,2,Metabotropic glutamate receptor 5,MODULATOR,Metabotropic glutamate receptor 5 modulator,GRM5
+FROVATRIPTAN SUCCINATE,CHEMBL2138684,4,5-hydroxytryptamine receptor 1B,AGONIST,Serotonin 1b (5-HT1b) receptor agonist,HTR1B/HTR1D
+FROVATRIPTAN SUCCINATE,CHEMBL2138684,4,5-hydroxytryptamine receptor 1D,AGONIST,Serotonin 1d (5-HT1d) receptor agonist,HTR1B/HTR1D
+ELPETRIGINE,CHEMBL29919,2,Sodium channel protein type 2 subunit alpha,BLOCKER,Sodium channel protein type II alpha subunit blocker,CACNA1A
+ELPETRIGINE,CHEMBL29919,2,Sodium channel protein type 3 subunit alpha,BLOCKER,Sodium channel protein type III alpha subunit blocker,CACNA1A
+ELPETRIGINE,CHEMBL29919,2,Voltage-gated L-type calcium channel,BLOCKER,Voltage-gated L-type calcium channel blocker,CACNA1A
+ELPETRIGINE,CHEMBL29919,2,Voltage-dependent N-type calcium channel subunit alpha-1B,BLOCKER,Voltage-gated N-type calcium channel alpha-1B subunit blocker,CACNA1A
+ELPETRIGINE,CHEMBL29919,2,Voltage-dependent P/Q-type calcium channel subunit alpha-1A,BLOCKER,Voltage-gated P/Q-type calcium channel alpha-1A subunit blocker,CACNA1A
+TOPIRAMATE,CHEMBL220492,4,Carbonic anhydrase 2,INHIBITOR,Carbonic anhydrase II inhibitor,
+TOPIRAMATE,CHEMBL220492,4,Carbonic anhydrase 4,INHIBITOR,Carbonic anhydrase IV inhibitor,
+TOPIRAMATE,CHEMBL220492,4,GABA-A receptor; anion channel,POSITIVE MODULATOR,GABA-A receptor; anion channel positive modulator,
+TOPIRAMATE,CHEMBL220492,4,Glutamate receptor ionotropic AMPA,ANTAGONIST,Glutamate receptor ionotropic AMPA antagonist,
+TOPIRAMATE,CHEMBL220492,4,Glutamate receptor ionotropic kainate,ANTAGONIST,Glutamate receptor ionotropic kainate antagonist,
+TOPIRAMATE,CHEMBL220492,4,Sodium channel alpha subunit,BLOCKER,Sodium channel alpha subunit blocker,

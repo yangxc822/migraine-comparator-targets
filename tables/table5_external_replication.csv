@@ -1,0 +1,22 @@
+lead_id,rsids,nearest_genes,tier,external_match,external_rsid,external_position,external_or,external_p,external_effect_allele,external_other_allele,finn_gen_alt,direction_consistent
+L01,rs9349379,PHACTR1,Tier 1 (all qualified),exact_rsid,rs9349379,6:12903725,0.9229,2.587e-18,G,A,G,True
+L02,rs7398375,"LRP1,LRP1-AS",Tier 2 (>=75%),exact_rsid,rs7398375,12:57147065,1.0541,5.773e-07,G,C,G,True
+L03,rs4910165,IRAG1,Tier 1 (all qualified),exact_rsid,rs4910165,11:10652497,1.0539,7.433e-08,G,C,G,True
+L04,rs34338164,PLEK,Tier 1 (all qualified),none,,,,,,,,
+L05,rs9653353,AC114765.1,Tier 2 (>=75%),exact_rsid,rs9653353,2:220237061,0.9803,0.02424,T,C,T,True
+L06,rs10909892,PRDM16,Tier 1 (all qualified),none,,,,,,,,
+L07,rs28489620,TEF,Tier 2 (>=75%),exact_rsid,rs28489620,22:41408712,0.9834,0.09927,A,G,A,True
+L08,rs35943161,DRAIC,Tier 1 (all qualified),exact_rsid,rs35943161,15:69904852,0.9821,0.106,T,C,T,True
+L09,"rs61098915,rs398079731,rs796476867",CACNA1A,Tier 1 (all qualified),none,,,,,,,,
+L10,rs113576784,ZNF385D,Tier 1 (all qualified),none,,,,,,,,
+L11,rs4841452,PINX1,Tier 1 (all qualified),exact_rsid,rs4841452,8:10829611,0.9997,0.9756,G,A,G,True
+L12,rs1457500006,LINC02694,Tier 1 (all qualified),none,,,,,,,,
+L13,rs2183947,H2BC5,MHC-excluded,exact_rsid,rs2183947,6:26159128,0.9735,0.01215,A,G,A,True
+L14,rs10995566,REEP3,Tier 2 (>=75%),exact_rsid,rs10995566,10:63603406,0.9851,0.1165,T,C,T,True
+L15,rs9266329,DHFRP2,MHC-excluded,exact_rsid,rs9266329,6:31363011,0.9854,0.1659,A,G,A,True
+L16,rs150957011,DGKI,Tier 3 (exploratory),exact_rsid,rs150957011,7:137713837,1.0436,0.2755,T,C,T,True
+L17,rs13049536,RUNX1,Tier 2 (>=75%),exact_rsid,rs13049536,21:35997330,1.0327,0.07257,T,C,T,True
+L18,rs569457091,ANTXR1,Tier 1 (all qualified),none,,,,,,,,
+L19,rs769747055,BRINP1,Tier 2 (>=75%),none,,,,,,,,
+L20,rs9486715,FHL5,Tier 2 (>=75%),exact_rsid,rs9486715,6:96611893,1.1032,2.624e-26,C,A,C,True
+L21,rs34411688,CTD-3023L14.3,Tier 3 (exploratory),exact_rsid,rs34411688,8:8551934,1.0051,0.6591,G,T,G,True

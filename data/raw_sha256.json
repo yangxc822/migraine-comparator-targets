@@ -1,0 +1,290 @@
+[
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\checksums.txt",
+    "relative_path": "chembl\\checksums.txt",
+    "bytes": 790,
+    "sha256": "e949808982cc9f0d08fa16b42ebe75b4e04b511d8b96693c973890e6e024e62a"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\chembl_37_sqlite.tar.gz",
+    "relative_path": "chembl\\chembl_37_sqlite.tar.gz",
+    "bytes": 5764252857,
+    "sha256": "33c203740555f96067710cdfc1c3c55d890660e5908ec5cbf5817492c290d281"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\chembl_uniprot_mapping.txt",
+    "relative_path": "chembl\\chembl_uniprot_mapping.txt",
+    "bytes": 1254330,
+    "sha256": "5b21436984a41e31bfe178d807544c7ece4649303c397d461c14a61f27f6d082"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\LICENSE",
+    "relative_path": "chembl\\LICENSE",
+    "bytes": 21142,
+    "sha256": "f0c22ca33207ad8a85129a71f1454fcf8f2f71c99e68da5da01538210fa3ffba"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\README",
+    "relative_path": "chembl\\README",
+    "bytes": 3616,
+    "sha256": "127e85ad43aefa88b5efdd168dbf6814114fdfcc529c23f76f83296a42b67fd3"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\REQUIRED.ATTRIBUTION",
+    "relative_path": "chembl\\REQUIRED.ATTRIBUTION",
+    "bytes": 733,
+    "sha256": "41eb0cf5eb2ceec5954db84f6c73969c7d928799fe39a7771140cdb0afc4a0df"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\clinicaltrials_gov\\migraine_stopped_studies.json",
+    "relative_path": "clinicaltrials_gov\\migraine_stopped_studies.json",
+    "bytes": 4659704,
+    "sha256": "1f973d1ff388b5d2c00ec71386c832f3f0686d3a0d11dc99e9593a50f53afb03"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_ALLANXIOUS.gz",
+    "relative_path": "finngen_r12\\finngen_R12_F5_ALLANXIOUS.gz",
+    "bytes": 817945912,
+    "sha256": "5ad31e3b483d20a1003a101e001a0a03b519f2055b90c31afdf32bb74d872315"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_ALLANXIOUS.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_F5_ALLANXIOUS.gz.tbi",
+    "bytes": 1776711,
+    "sha256": "27590308032a41a50fcb363aa592a308490eb00eada7f24d260c678316e24e72"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_DEPRESSIO.gz",
+    "relative_path": "finngen_r12\\finngen_R12_F5_DEPRESSIO.gz",
+    "bytes": 819635857,
+    "sha256": "f137f3b3b3652c7731b03c6cc34a1650aea4dc7b14f75d7772df305c1c3dd852"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_DEPRESSIO.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_F5_DEPRESSIO.gz.tbi",
+    "bytes": 1776883,
+    "sha256": "d759e88f4a8f496aa2c84d06fbcb34d37bd3d0845ad96c18a5de6dbae5b48d6d"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_HEADACHE.gz",
+    "relative_path": "finngen_r12\\finngen_R12_G6_HEADACHE.gz",
+    "bytes": 815539451,
+    "sha256": "dfe9ecc2d39a6a1c9b1124f5804c66a855d983632d4250bfee3e9196f6a3566e"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_HEADACHE.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_G6_HEADACHE.gz.tbi",
+    "bytes": 1775767,
+    "sha256": "09fbc2f657cd9a243bbb46b21e6ff0b5db3b5eb4005b44145b7026bfe411fb36"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE.gz",
+    "relative_path": "finngen_r12\\finngen_R12_G6_MIGRAINE.gz",
+    "bytes": 816941370,
+    "sha256": "0704fcf2643d147afa50396ee41fdf95e8290a72de03136e41d61c712ec8e3bc"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_G6_MIGRAINE.gz.tbi",
+    "bytes": 1776637,
+    "sha256": "d624e6ccff8d4047e48a353f13e6efccd875691c82b7c208206f7d5a4c3e61ec"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_NO_AURA.gz",
+    "relative_path": "finngen_r12\\finngen_R12_G6_MIGRAINE_NO_AURA.gz",
+    "bytes": 814069977,
+    "sha256": "49e61d9b1143ff093eedfd449998e69630a1b18d2705b0a2c0c3dfe5f2940d1a"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_NO_AURA.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_G6_MIGRAINE_NO_AURA.gz.tbi",
+    "bytes": 1775553,
+    "sha256": "3fa9b98ef4f35b8f37f5536d44bbca029ebdcafaab4351a9146c97bded673637"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_WITH_AURA.gz",
+    "relative_path": "finngen_r12\\finngen_R12_G6_MIGRAINE_WITH_AURA.gz",
+    "bytes": 814335795,
+    "sha256": "e5249010e79769a52aee9c262b268787c9738333e04f0d9cb8f5ac6b4e6edf1a"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_WITH_AURA.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_G6_MIGRAINE_WITH_AURA.gz.tbi",
+    "bytes": 1775591,
+    "sha256": "02d3898e7cc31142d3f7a667b39ed8f325b825feb0b767276ed336c7e0a245c4"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_K11_IBS.gz",
+    "relative_path": "finngen_r12\\finngen_R12_K11_IBS.gz",
+    "bytes": 814192807,
+    "sha256": "e958aec642573e32d5aaa176882137be7272c19e43dbfc78b8a780dbf49d9ba8"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_K11_IBS.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_K11_IBS.gz.tbi",
+    "bytes": 1775645,
+    "sha256": "e37b8544716a447e738dc248d205b5420be56f5d2f1289e29a7936d39f3eaf2f"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_FIBROMYALGIA.gz",
+    "relative_path": "finngen_r12\\finngen_R12_M13_FIBROMYALGIA.gz",
+    "bytes": 810479105,
+    "sha256": "42305e3101a802c884c63d3910ecdc7de63e4f67ce1d4a33955974b602a244fe"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_FIBROMYALGIA.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_M13_FIBROMYALGIA.gz.tbi",
+    "bytes": 1774492,
+    "sha256": "0dd693deb7f416661717665765bebf5b3ec5a5118251161b3161439dbd2b7e5d"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz",
+    "relative_path": "finngen_r12\\finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz",
+    "bytes": 820020246,
+    "sha256": "413780238efef7c2130bfbd727709ef18a70bef793b5690d12dcd1b3600e20c4"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz.tbi",
+    "bytes": 1776935,
+    "sha256": "8a22cb4b64a0baf70266f2f1d8bf3de169a133a84c1678c80b7cfbe6aa9c485b"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_MIGRAINE_TRIPTAN.gz",
+    "relative_path": "finngen_r12\\finngen_R12_MIGRAINE_TRIPTAN.gz",
+    "bytes": 818858006,
+    "sha256": "414431db5e3788f62a2d9883ddb90b0a55ed0aed4b9d50179daee1d5ad4b9328"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_MIGRAINE_TRIPTAN.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_MIGRAINE_TRIPTAN.gz.tbi",
+    "bytes": 1776586,
+    "sha256": "542dfd8195c49685e09a3d9a10db9fae4eec8a425edaa58416e4e1b01579ea9c"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_PAIN.gz",
+    "relative_path": "finngen_r12\\finngen_R12_PAIN.gz",
+    "bytes": 820988965,
+    "sha256": "bcea155077e82c95e8fb985c8beef8ddc429322a4a9b2c99e9a657d61a0c672d"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_PAIN.gz.tbi",
+    "relative_path": "finngen_r12\\finngen_R12_PAIN.gz.tbi",
+    "bytes": 1777642,
+    "sha256": "b83a1edaa8569d37c4401673b67fbb50303c539f4d75d87a308e56603797aad8"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\Brain-Cortex.nominal.allpairs.txt.gz",
+    "relative_path": "gtex_v8\\Brain-Cortex.nominal.allpairs.txt.gz",
+    "bytes": 2430760162,
+    "sha256": "9eca7a3803e83f238dfef589ea8875b98d71e25d6461a4c606f82ec366f32702"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_Analysis_v8_eQTL_covariates.tar.gz",
+    "relative_path": "gtex_v8\\GTEx_Analysis_v8_eQTL_covariates.tar.gz",
+    "bytes": 6561321,
+    "sha256": "704a0aa10550aeda93dd92e7d36c757b50bd1bd5f0a754445300bb1edfd1fa46"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_Analysis_v8_eQTL_EUR.tar",
+    "relative_path": "gtex_v8\\GTEx_Analysis_v8_eQTL_EUR.tar",
+    "bytes": 2141265920,
+    "sha256": "2d7b4c4a92b8389144e784fe824711b04195ccd353777f4cde6d3a5d18c90e7c"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_Analysis_v8_eQTL_independent.tar",
+    "relative_path": "gtex_v8\\GTEx_Analysis_v8_eQTL_independent.tar",
+    "bytes": 42106880,
+    "sha256": "6b2e530f0420eda169cf52753dbd079a7239a92ea9c9dac64d35451ab0bd9a88"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_eQTL_description.tsv",
+    "relative_path": "gtex_v8\\GTEx_eQTL_description.tsv",
+    "bytes": 4911,
+    "sha256": "89013a67d67399c01fcdf12e7086dc021dda788a9ac8c9a99a150b93eab82dd0"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\README_eQTL_v8.txt",
+    "relative_path": "gtex_v8\\README_eQTL_v8.txt",
+    "bytes": 5110,
+    "sha256": "509899b71f0dc790e862f36366043e66c6bdb886efc7281bd1708737d6062ab0"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\Whole-Blood.nominal.allpairs.txt.gz",
+    "relative_path": "gtex_v8\\Whole-Blood.nominal.allpairs.txt.gz",
+    "bytes": 1771049332,
+    "sha256": "41a230f94521e49cf02a7d4fc6926c801e341c878ac394069ed96033bdeabeb5"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016.h.tsv.gz",
+    "relative_path": "gwas_catalog\\GCST90000016.h.tsv.gz",
+    "bytes": 164379464,
+    "sha256": "112925819dec7cc3e7431628576df0cfe30746e453ddfd571215ffc2148a432e"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016.h.tsv.gz-meta.yaml",
+    "relative_path": "gwas_catalog\\GCST90000016.h.tsv.gz-meta.yaml",
+    "bytes": 1716,
+    "sha256": "aaa1f0d3c9afde3c32c1c611ceaa309b86d94a301bf7aa767c3625c2b30a5989"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016.h.tsv.gz.tbi",
+    "relative_path": "gwas_catalog\\GCST90000016.h.tsv.gz.tbi",
+    "bytes": 1544230,
+    "sha256": "c467857618c1ce03d3e3ba0b015885bc6f9112a64dcc71b6eed673f6484e2af8"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_associations.json",
+    "relative_path": "gwas_catalog\\GCST90000016_associations.json",
+    "bytes": 29685,
+    "sha256": "ae5839ed1a4305251333c87baa8cfe675307360b7f4cef21fabe5433c16d57a0"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_buildGRCh37.tsv",
+    "relative_path": "gwas_catalog\\GCST90000016_buildGRCh37.tsv",
+    "bytes": 393743045,
+    "sha256": "1c2aacc8249c7b39e693b14b38261bb4d8632c5bc8c9fb4fdb8cd5e150bc307c"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_buildGRCh37.tsv-meta.yaml",
+    "relative_path": "gwas_catalog\\GCST90000016_buildGRCh37.tsv-meta.yaml",
+    "bytes": 1817,
+    "sha256": "e1de1e88466d7b8f23c1975d7f1b0866b367318555f90fb5df91a350cb24c134"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_md5sum.txt",
+    "relative_path": "gwas_catalog\\GCST90000016_md5sum.txt",
+    "bytes": 134,
+    "sha256": "c2a7d299ae1e76ff64e31cd9d40675f662dde52bd8121f98d95da306b074888a"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_README.txt",
+    "relative_path": "gwas_catalog\\GCST90000016_README.txt",
+    "bytes": 430,
+    "sha256": "1b0f184055e0c0a77cb13fa56f69abcfbf05b00e35aec6ce670513b1b1dfcda7"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\migraine_studies.json",
+    "relative_path": "gwas_catalog\\migraine_studies.json",
+    "bytes": 30402,
+    "sha256": "e24e901ba93833ab87b06f18a5d3df90d15f69132564fedd3acefb27d239905a"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\open_targets\\disease_migraine.json",
+    "relative_path": "open_targets\\disease_migraine.json",
+    "bytes": 288,
+    "sha256": "4e9b794aa6b4b83b83ca94ad408340cbbe849da379b3061874f32517e565583e"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\open_targets\\migraine_associated_targets.json",
+    "relative_path": "open_targets\\migraine_associated_targets.json",
+    "bytes": 578900,
+    "sha256": "ffcb87253150da6412aff44cd73513ed90664c45c82fcdb39cbca465fc0a7e6c"
+  },
+  {
+    "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\open_targets\\migraine_drug_candidates.json",
+    "relative_path": "open_targets\\migraine_drug_candidates.json",
+    "bytes": 61075,
+    "sha256": "d57446f30128dd889a2d11a9bd029686e19f3ad559d3af9b09055bb4d204555e"
+  }
+]

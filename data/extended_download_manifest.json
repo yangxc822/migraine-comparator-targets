@@ -1,0 +1,219 @@
+{
+  "downloaded_at": "2026-12-04",
+  "purpose": "tissue-wide eQTL and full-locus SuSiE colocalisation",
+  "remote_sources": [
+    {
+      "name": "eQTL Catalogue GTEx v8 complete nominal associations",
+      "base_url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/",
+      "access": "GRCh38-region tabix queries"
+    },
+    {
+      "name": "1000 Genomes 30x phased GRCh38 EUR LD",
+      "base_url": "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20201028_3202_phased/",
+      "access": "GRCh38-region tabix queries"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/raw/gtex_v8/GTEx_v8_finemapping_CAVIAR.tar",
+      "bytes": 901099520,
+      "sha256": "291243c87157e23ad0d7f08d9f94fc89dcc551b5ba440f488955d62b5e246d9c"
+    },
+    {
+      "path": "data/raw/1000G_integrated_call_samples_v3.20130502.ALL.panel",
+      "bytes": 55156,
+      "sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_dataset_metadata_r7.tsv",
+      "bytes": 75969,
+      "sha256": "70b0b6eac8a607568d11b3f2d8ad6cf6e9bb430ffafa4883627797d8967785ea"
+    },
+    {
+      "path": "data/comparator_correlation_sensitivity.csv",
+      "bytes": 273762,
+      "sha256": "3aafcb4a4de07a79622a329e67fc9a9e4fc62ec65800bf076f633d6a67857aa7"
+    },
+    {
+      "path": "data/comparator_correlation_sensitivity.json",
+      "bytes": 2491,
+      "sha256": "89e8f9547f9adb2e2aa9e2b6e15857f19384d5cbe6cb34c4d40a130273c58dfe"
+    },
+    {
+      "path": "tables/tableS13_comparator_correlation_tiers.csv",
+      "bytes": 6544,
+      "sha256": "5fbf806d3717a3b8b02659c89fac844d73481bd78155975fae7aa53f2fdefa1e"
+    },
+    {
+      "path": "tables/tableS14_comparator_correlation_summary.csv",
+      "bytes": 441,
+      "sha256": "aa785484fa9c1a3ee41e57a8703d6b3940331017cb63377bfe4948b8cf8f293b"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_gt_expr/QTD000171.credible_sets.tsv.gz",
+      "bytes": 2185199,
+      "sha256": "22597ba1bafeed7d9175a377832b8d1fa6f7c47290752647faf443e7ac736d2b"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_gt_expr/QTD000176.credible_sets.tsv.gz",
+      "bytes": 1530123,
+      "sha256": "c6e479adcad5e2dbac827540d2eb69dff592057e692c49dc9c085fb0519d0335"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_gt_expr/QTD000186.credible_sets.tsv.gz",
+      "bytes": 1208413,
+      "sha256": "be50447508f4a460eb2f0b6165e1cbd7dbeaebf03305a1641656a023bcfe76f3"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_gt_expr/QTD000141.credible_sets.tsv.gz",
+      "bytes": 4103712,
+      "sha256": "69db6afa8bd2feac7235c0831dc21cd7b3d3f1b2761eae7ab5a4e3f7ab3e2c0a"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_gt_expr/QTD000286.credible_sets.tsv.gz",
+      "bytes": 5264471,
+      "sha256": "908100a818644b101c64b036c786e91e81deb28e2ab107d2e3018df2d76eff7b"
+    },
+    {
+      "path": "data/raw/eqtl_catalogue_gt_expr/QTD000356.credible_sets.tsv.gz",
+      "bytes": 3323960,
+      "sha256": "edd820667eb200f0af6af1dcf6a65ec9870148c1591aceb8d29a5c82a999e4b4"
+    },
+    {
+      "path": "data/full_locus/inputs/CACNA1A__Brain_Cerebellum.rds",
+      "bytes": 648865,
+      "sha256": "30086b06a7ed1ad271dd87bf96807322856c0a250890430820e412c1edf31878"
+    },
+    {
+      "path": "data/full_locus/inputs/IRAG1__Brain_Caudate_basal_ganglia.rds",
+      "bytes": 852647,
+      "sha256": "cff90f24b3f49c23ad3ceea5e0f8ed6876484ef83a58f47c04a32afb3306add9"
+    },
+    {
+      "path": "data/full_locus/inputs/IRAG1__Brain_Frontal_Cortex_BA9.rds",
+      "bytes": 839161,
+      "sha256": "f46bea95e050453c26102234ea0254b6ab02e3424543285de6fabdc1c198d82a"
+    },
+    {
+      "path": "data/full_locus/inputs/IRAG1__Brain_Hippocampus.rds",
+      "bytes": 830205,
+      "sha256": "dc51893563bba6f4a85e22235ce0cc4a699a8df13e39a47c169a768b31c8b6e5"
+    },
+    {
+      "path": "data/full_locus/inputs/IRAG1__Brain_Putamen_basal_ganglia.rds",
+      "bytes": 841020,
+      "sha256": "a9790d82d7402607385a10ede7800a58f1cf4fda98a9fb0d66f14ec7d927cdbc"
+    },
+    {
+      "path": "data/full_locus/inputs/IRAG1__Brain_Substantia_nigra.rds",
+      "bytes": 818958,
+      "sha256": "92cc246eb113d0a6db8e2a373f8b97a6f7d4ecd3f93117ae671acb61017d951c"
+    },
+    {
+      "path": "data/full_locus/inputs/LRP1__Skin_Sun_Exposed_Lower_leg.rds",
+      "bytes": 581839,
+      "sha256": "50846a6da9dbf7b1005eb56ebc99fc0f61575d799c559eac62ece7f9c127f918"
+    },
+    {
+      "path": "data/full_locus/inputs/PHACTR1__Artery_Tibial.rds",
+      "bytes": 737974,
+      "sha256": "7598920ab4ad8180c69d5acfe1fda7ac0a5158152857f2df1b25b4b3aa468e3d"
+    },
+    {
+      "path": "data/full_locus/inputs/PINX1__Adipose_Subcutaneous.rds",
+      "bytes": 1159030,
+      "sha256": "555592f6cd6d45ea5d1d76dd3d3985c25ee61ed01300c2cabd0ad8754c08b2af"
+    },
+    {
+      "path": "data/full_locus/inputs/PRDM16__Nerve_Tibial.rds",
+      "bytes": 957476,
+      "sha256": "dacf8f57777b441b8e8e2d2b7d3179c074e451501264d6cd6c4c955b240b1de3"
+    },
+    {
+      "path": "data/full_locus/inputs/REEP3__Artery_Tibial.rds",
+      "bytes": 666059,
+      "sha256": "536fc1b501675ba3d4eaf70143da71d626a11c7e8492198adf4fc9e5d30ef49d"
+    },
+    {
+      "path": "data/full_locus/inputs/REEP3__Cells_Cultured_fibroblasts.rds",
+      "bytes": 664656,
+      "sha256": "471d6bb8b80683201095aee8ace6b054a26764c4b43f784c92e3067b1a845ef6"
+    },
+    {
+      "path": "data/full_locus/inputs/REEP3__Esophagus_Mucosa.rds",
+      "bytes": 664744,
+      "sha256": "ec82fddbecccfe19718057e62620d1f0dac3e58a2baca8a3a224bdf1d0bff9af"
+    },
+    {
+      "path": "data/full_locus/inputs/REEP3__Pituitary.rds",
+      "bytes": 629187,
+      "sha256": "cca9aa5cc388f363f8b90b3fee4311a9e4dcd97f22c2d2950317c6797849472e"
+    },
+    {
+      "path": "data/full_locus/inputs/REEP3__Testis.rds",
+      "bytes": 661771,
+      "sha256": "0f79baae3ffa724fcddfd679a1301ddcf0fdb8bb83e6b36502e5f31a5b0aa85c"
+    },
+    {
+      "path": "data/full_locus/inputs/TEF__Cells_EBV-transformed_lymphocytes.rds",
+      "bytes": 604549,
+      "sha256": "8c569c82b38cf139d4f5209719739ff047625045393a2cd4c296c284a06fe431"
+    },
+    {
+      "path": "data/full_locus/inputs/TEF__Whole_Blood.rds",
+      "bytes": 641935,
+      "sha256": "7ead61635e51bfeec1fbb6b6f0d0eb82d4fd6046a098dbb4702038eed21070fe"
+    },
+    {
+      "path": "data/full_locus/ld/CACNA1A.full_locus_ld.rds",
+      "bytes": 41676256,
+      "sha256": "16a08291274c0ff1b3a9a966fd31ebe56b43cc050e9db1a5cdaca4ec5eb3bed1"
+    },
+    {
+      "path": "data/full_locus/ld/IRAG1.full_locus_ld.rds",
+      "bytes": 215366885,
+      "sha256": "34a5fdf9073852ecbd28d5828b5ddfd80ace7fa1bf66f24c6486f40a7c63932a"
+    },
+    {
+      "path": "data/full_locus/ld/LRP1.full_locus_ld.rds",
+      "bytes": 32553083,
+      "sha256": "edf21bd196b908d5e004e00511420168fe34a3e974825977f1e949518e82796a"
+    },
+    {
+      "path": "data/full_locus/ld/PHACTR1.full_locus_ld.rds",
+      "bytes": 27371456,
+      "sha256": "0ca56292dcb2a8538d6f11089cd63804645eb5417462bdb10e2e726126d02306"
+    },
+    {
+      "path": "data/full_locus/ld/PINX1.full_locus_ld.rds",
+      "bytes": 316458290,
+      "sha256": "8930925b9760ded1ad4b932d3c83a387b387c559c978c517cf83ec8b44509af1"
+    },
+    {
+      "path": "data/full_locus/ld/PRDM16.full_locus_ld.rds",
+      "bytes": 116214746,
+      "sha256": "dfda5c07baea7c04c71737b766e736f107e5576c1e1516abdffca40c6f611111"
+    },
+    {
+      "path": "data/full_locus/ld/REEP3.full_locus_ld.rds",
+      "bytes": 65285759,
+      "sha256": "82ad39cd3632154d064fdec1579a03a8b997e854b0eec4a82576a713ac34584d"
+    },
+    {
+      "path": "data/full_locus/ld/TEF.full_locus_ld.rds",
+      "bytes": 44273274,
+      "sha256": "21dbf87f6f0b3249aed841baf7906103a0a3fc65803754f0e69e15a53be1b9fd"
+    },
+    {
+      "path": "data/full_locus/results/full_locus_coloc_susie_pairs.csv",
+      "bytes": 7796,
+      "sha256": "e22755a20a8523bb52231a9240a9a57c2e96b7bec1ae88cdaef2aae24fe618fd"
+    },
+    {
+      "path": "data/full_locus/results/full_locus_coloc_susie_summary.csv",
+      "bytes": 6613,
+      "sha256": "6d7251a78adb988089b824a28b9e200e361bcc3f0153a141e663faf3365408e9"
+    }
+  ],
+  "total_bytes": 1791143995
+}

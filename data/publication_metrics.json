@@ -1,0 +1,65 @@
+{
+  "finngen": {
+    "endpoints": 11,
+    "all_lead_loci": 266,
+    "primary_lead_loci": 21,
+    "non_mhc_primary_lead_loci": 19,
+    "comparator_contrasts": 126,
+    "relation_counts": {
+      "migraine-predominant": 110,
+      "similar": 11,
+      "power-limited": 5
+    },
+    "tier_counts": {
+      "Tier 1 (all qualified)": 10,
+      "Tier 2 (>=75%)": 7,
+      "MHC-excluded": 2,
+      "Tier 3 (exploratory)": 2
+    },
+    "subtype_direction_consistency": {
+      "n": 21,
+      "consistent": 21,
+      "fraction": 1.0
+    },
+    "triptan_direction_consistency": {
+      "n": 21,
+      "consistent": 21,
+      "fraction": 1.0
+    }
+  },
+  "external": {
+    "exact_rsid_matches": 14,
+    "direction_consistent": 14
+  },
+  "targets": {
+    "annotated_protein_coding_nearest_genes": 10,
+    "genes_with_cis_eqtl": 6,
+    "mr_variant_outcome_rows": 99,
+    "mr_specificity_contrasts": 54,
+    "eqtl_f_min": 16.243873789316446,
+    "eqtl_f_max": 172.96997151915122,
+    "minimum_specificity_unadjusted_p": 0.1089000499457012,
+    "minimum_specificity_fdr": 0.9319503285414412,
+    "nominal_mr_outcomes": 4,
+    "nominal_primary_migraine_outcomes": 0,
+    "median_specificity_ci_width": 0.9834815011183937
+  },
+  "trials": {
+    "stopped_studies": 174,
+    "reason_counts": {
+      "Enrollment": 65,
+      "Other": 32,
+      "Funding or business": 29,
+      "Missing reason": 19,
+      "Administrative or logistics": 10,
+      "Efficacy or futility": 7,
+      "COVID-19": 7,
+      "Safety or toxicity": 5
+    }
+  },
+  "pathway_anchors": {
+    "n_genes": 6,
+    "within_250kb_any_endpoint": 1,
+    "within_250kb_primary_migraine": 1
+  }
+}

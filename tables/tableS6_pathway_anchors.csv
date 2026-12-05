@@ -1,0 +1,7 @@
+gene,pathway_role,chrom,gene_start,gene_stop,nearest_lead_id,nearest_lead_phenotype,nearest_lead_rsids,nearest_lead_gene_annotation,distance_bp,within_250kb_any_endpoint,within_1mb_any_endpoint,n_primary_leads_within_250kb,n_non_mhc_primary_leads_within_250kb,primary_lead_ids_within_250kb
+CALCA,CGRP ligand,11,15950766,15958590,MIGRAINE_TRIPTAN:15008404,Triptan-purchase migraine,rs16924840,CALCB,942362,False,True,0,0,
+CALCRL,CGRP receptor,2,187341964,187450937,PAIN:192937162,Broad pain,rs1112629,PCGEM1,5486225,False,False,0,0,
+RAMP1,CGRP receptor,2,237858280,237911246,MIGRAINE_TRIPTAN:233905414,Triptan-purchase migraine,rs10187654,TRPM8,3952866,False,False,0,0,
+HTR1B,Triptan target,6,77408744,77424013,MIGRAINE_TRIPTAN:96611893,Triptan-purchase migraine,rs9486715,FHL5,19187880,False,False,0,0,
+HTR1D,Triptan target,1,23192058,23210462,F5_DEPRESSIO:17381854,Depression,rs7556072,PADI6,5810204,False,False,0,0,
+CACNA1A,Migraine channel,19,13216414,13462942,G6_MIGRAINE:13229062,Migraine,"rs61098915,rs398079731,rs796476867",CACNA1A,0,True,True,1,1,L09

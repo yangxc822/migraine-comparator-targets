@@ -1,0 +1,342 @@
+{
+  "downloaded_at": "2026-12-04",
+  "files": [
+    {
+      "name": "Brain-Cortex.nominal.allpairs.txt.gz",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/editing-qtl/all_associations/Brain-Cortex.nominal.allpairs.txt.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\Brain-Cortex.nominal.allpairs.txt.gz",
+      "bytes": 2430760162,
+      "status": "cached",
+      "sha256": "9eca7a3803e83f238dfef589ea8875b98d71e25d6461a4c606f82ec366f32702"
+    },
+    {
+      "name": "GCST90000016.h.tsv.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/harmonised/GCST90000016.h.tsv.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016.h.tsv.gz",
+      "bytes": 164379464,
+      "status": "cached",
+      "sha256": "112925819dec7cc3e7431628576df0cfe30746e453ddfd571215ffc2148a432e"
+    },
+    {
+      "name": "GCST90000016.h.tsv.gz-meta.yaml",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/harmonised/GCST90000016.h.tsv.gz-meta.yaml",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016.h.tsv.gz-meta.yaml",
+      "bytes": 1716,
+      "status": "cached",
+      "sha256": "aaa1f0d3c9afde3c32c1c611ceaa309b86d94a301bf7aa767c3625c2b30a5989"
+    },
+    {
+      "name": "GCST90000016.h.tsv.gz.tbi",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/harmonised/GCST90000016.h.tsv.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016.h.tsv.gz.tbi",
+      "bytes": 1544230,
+      "status": "cached",
+      "sha256": "c467857618c1ce03d3e3ba0b015885bc6f9112a64dcc71b6eed673f6484e2af8"
+    },
+    {
+      "name": "GCST90000016_README.txt",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/README.txt",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_README.txt",
+      "bytes": 430,
+      "status": "cached",
+      "sha256": "1b0f184055e0c0a77cb13fa56f69abcfbf05b00e35aec6ce670513b1b1dfcda7"
+    },
+    {
+      "name": "GCST90000016_buildGRCh37.tsv",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/GCST90000016_buildGRCh37.tsv",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_buildGRCh37.tsv",
+      "bytes": 393743045,
+      "status": "cached",
+      "sha256": "1c2aacc8249c7b39e693b14b38261bb4d8632c5bc8c9fb4fdb8cd5e150bc307c"
+    },
+    {
+      "name": "GCST90000016_buildGRCh37.tsv-meta.yaml",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/GCST90000016_buildGRCh37.tsv-meta.yaml",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_buildGRCh37.tsv-meta.yaml",
+      "bytes": 1817,
+      "status": "cached",
+      "sha256": "e1de1e88466d7b8f23c1975d7f1b0866b367318555f90fb5df91a350cb24c134"
+    },
+    {
+      "name": "GCST90000016_md5sum.txt",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000016/md5sum.txt",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gwas_catalog\\GCST90000016_md5sum.txt",
+      "bytes": 134,
+      "status": "cached",
+      "sha256": "c2a7d299ae1e76ff64e31cd9d40675f662dde52bd8121f98d95da306b074888a"
+    },
+    {
+      "name": "GTEx_Analysis_v8_eQTL_EUR.tar",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/single-tissue-cis-qtl/GTEx_Analysis_v8_eQTL_EUR.tar",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_Analysis_v8_eQTL_EUR.tar",
+      "bytes": 2141265920,
+      "status": "cached",
+      "sha256": "2d7b4c4a92b8389144e784fe824711b04195ccd353777f4cde6d3a5d18c90e7c"
+    },
+    {
+      "name": "GTEx_Analysis_v8_eQTL_covariates.tar.gz",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/single-tissue-cis-qtl/GTEx_Analysis_v8_eQTL_covariates.tar.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_Analysis_v8_eQTL_covariates.tar.gz",
+      "bytes": 6561321,
+      "status": "cached",
+      "sha256": "704a0aa10550aeda93dd92e7d36c757b50bd1bd5f0a754445300bb1edfd1fa46"
+    },
+    {
+      "name": "GTEx_Analysis_v8_eQTL_independent.tar",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/single-tissue-cis-qtl/GTEx_Analysis_v8_eQTL_independent.tar",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_Analysis_v8_eQTL_independent.tar",
+      "bytes": 42106880,
+      "status": "cached",
+      "sha256": "6b2e530f0420eda169cf52753dbd079a7239a92ea9c9dac64d35451ab0bd9a88"
+    },
+    {
+      "name": "GTEx_eQTL_description.tsv",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/editing-qtl/all_associations/description.tsv",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\GTEx_eQTL_description.tsv",
+      "bytes": 4911,
+      "status": "cached",
+      "sha256": "89013a67d67399c01fcdf12e7086dc021dda788a9ac8c9a99a150b93eab82dd0"
+    },
+    {
+      "name": "README_eQTL_v8.txt",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/single-tissue-cis-qtl/README_eQTL_v8.txt",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\README_eQTL_v8.txt",
+      "bytes": 5110,
+      "status": "cached",
+      "sha256": "509899b71f0dc790e862f36366043e66c6bdb886efc7281bd1708737d6062ab0"
+    },
+    {
+      "name": "Whole-Blood.nominal.allpairs.txt.gz",
+      "url": "https://storage.googleapis.com/adult-gtex/bulk-qtl/v8/editing-qtl/all_associations/Whole-Blood.nominal.allpairs.txt.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\gtex_v8\\Whole-Blood.nominal.allpairs.txt.gz",
+      "bytes": 1771049332,
+      "status": "cached",
+      "sha256": "41a230f94521e49cf02a7d4fc6926c801e341c878ac394069ed96033bdeabeb5"
+    },
+    {
+      "name": "chembl_37_sqlite.tar.gz",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/chembl_37_sqlite.tar.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\chembl_37_sqlite.tar.gz",
+      "bytes": 5764252857,
+      "status": "cached",
+      "sha256": "33c203740555f96067710cdfc1c3c55d890660e5908ec5cbf5817492c290d281"
+    },
+    {
+      "name": "chembl_LICENSE",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/LICENSE",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\LICENSE",
+      "bytes": 21142,
+      "status": "cached",
+      "sha256": "f0c22ca33207ad8a85129a71f1454fcf8f2f71c99e68da5da01538210fa3ffba"
+    },
+    {
+      "name": "chembl_README",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/README",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\README",
+      "bytes": 3616,
+      "status": "cached",
+      "sha256": "127e85ad43aefa88b5efdd168dbf6814114fdfcc529c23f76f83296a42b67fd3"
+    },
+    {
+      "name": "chembl_REQUIRED.ATTRIBUTION",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/REQUIRED.ATTRIBUTION",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\REQUIRED.ATTRIBUTION",
+      "bytes": 733,
+      "status": "cached",
+      "sha256": "41eb0cf5eb2ceec5954db84f6c73969c7d928799fe39a7771140cdb0afc4a0df"
+    },
+    {
+      "name": "chembl_checksums.txt",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/checksums.txt",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\checksums.txt",
+      "bytes": 790,
+      "status": "cached",
+      "sha256": "e949808982cc9f0d08fa16b42ebe75b4e04b511d8b96693c973890e6e024e62a"
+    },
+    {
+      "name": "chembl_uniprot_mapping.txt",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/latest/chembl_uniprot_mapping.txt",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\chembl\\chembl_uniprot_mapping.txt",
+      "bytes": 1254330,
+      "status": "cached",
+      "sha256": "5b21436984a41e31bfe178d807544c7ece4649303c397d461c14a61f27f6d082"
+    },
+    {
+      "name": "finngen_R12_F5_ALLANXIOUS.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_F5_ALLANXIOUS.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_ALLANXIOUS.gz",
+      "bytes": 817945912,
+      "status": "cached",
+      "sha256": "5ad31e3b483d20a1003a101e001a0a03b519f2055b90c31afdf32bb74d872315"
+    },
+    {
+      "name": "finngen_R12_F5_ALLANXIOUS.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_F5_ALLANXIOUS.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_ALLANXIOUS.gz.tbi",
+      "bytes": 1776711,
+      "status": "cached",
+      "sha256": "27590308032a41a50fcb363aa592a308490eb00eada7f24d260c678316e24e72"
+    },
+    {
+      "name": "finngen_R12_F5_DEPRESSIO.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_F5_DEPRESSIO.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_DEPRESSIO.gz",
+      "bytes": 819635857,
+      "status": "cached",
+      "sha256": "f137f3b3b3652c7731b03c6cc34a1650aea4dc7b14f75d7772df305c1c3dd852"
+    },
+    {
+      "name": "finngen_R12_F5_DEPRESSIO.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_F5_DEPRESSIO.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_F5_DEPRESSIO.gz.tbi",
+      "bytes": 1776883,
+      "status": "cached",
+      "sha256": "d759e88f4a8f496aa2c84d06fbcb34d37bd3d0845ad96c18a5de6dbae5b48d6d"
+    },
+    {
+      "name": "finngen_R12_G6_HEADACHE.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_HEADACHE.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_HEADACHE.gz",
+      "bytes": 815539451,
+      "status": "cached",
+      "sha256": "dfe9ecc2d39a6a1c9b1124f5804c66a855d983632d4250bfee3e9196f6a3566e"
+    },
+    {
+      "name": "finngen_R12_G6_HEADACHE.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_HEADACHE.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_HEADACHE.gz.tbi",
+      "bytes": 1775767,
+      "status": "cached",
+      "sha256": "09fbc2f657cd9a243bbb46b21e6ff0b5db3b5eb4005b44145b7026bfe411fb36"
+    },
+    {
+      "name": "finngen_R12_G6_MIGRAINE.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_MIGRAINE.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE.gz",
+      "bytes": 816941370,
+      "status": "cached",
+      "sha256": "0704fcf2643d147afa50396ee41fdf95e8290a72de03136e41d61c712ec8e3bc"
+    },
+    {
+      "name": "finngen_R12_G6_MIGRAINE.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_MIGRAINE.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE.gz.tbi",
+      "bytes": 1776637,
+      "status": "cached",
+      "sha256": "d624e6ccff8d4047e48a353f13e6efccd875691c82b7c208206f7d5a4c3e61ec"
+    },
+    {
+      "name": "finngen_R12_G6_MIGRAINE_NO_AURA.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_MIGRAINE_NO_AURA.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_NO_AURA.gz",
+      "bytes": 814069977,
+      "status": "cached",
+      "sha256": "49e61d9b1143ff093eedfd449998e69630a1b18d2705b0a2c0c3dfe5f2940d1a"
+    },
+    {
+      "name": "finngen_R12_G6_MIGRAINE_NO_AURA.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_MIGRAINE_NO_AURA.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_NO_AURA.gz.tbi",
+      "bytes": 1775553,
+      "status": "cached",
+      "sha256": "3fa9b98ef4f35b8f37f5536d44bbca029ebdcafaab4351a9146c97bded673637"
+    },
+    {
+      "name": "finngen_R12_G6_MIGRAINE_WITH_AURA.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_MIGRAINE_WITH_AURA.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_WITH_AURA.gz",
+      "bytes": 814335795,
+      "status": "cached",
+      "sha256": "e5249010e79769a52aee9c262b268787c9738333e04f0d9cb8f5ac6b4e6edf1a"
+    },
+    {
+      "name": "finngen_R12_G6_MIGRAINE_WITH_AURA.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_G6_MIGRAINE_WITH_AURA.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_G6_MIGRAINE_WITH_AURA.gz.tbi",
+      "bytes": 1775591,
+      "status": "cached",
+      "sha256": "02d3898e7cc31142d3f7a667b39ed8f325b825feb0b767276ed336c7e0a245c4"
+    },
+    {
+      "name": "finngen_R12_K11_IBS.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_K11_IBS.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_K11_IBS.gz",
+      "bytes": 814192807,
+      "status": "cached",
+      "sha256": "e958aec642573e32d5aaa176882137be7272c19e43dbfc78b8a780dbf49d9ba8"
+    },
+    {
+      "name": "finngen_R12_K11_IBS.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_K11_IBS.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_K11_IBS.gz.tbi",
+      "bytes": 1775645,
+      "status": "cached",
+      "sha256": "e37b8544716a447e738dc248d205b5420be56f5d2f1289e29a7936d39f3eaf2f"
+    },
+    {
+      "name": "finngen_R12_M13_FIBROMYALGIA.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_FIBROMYALGIA.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_FIBROMYALGIA.gz",
+      "bytes": 810479105,
+      "status": "cached",
+      "sha256": "42305e3101a802c884c63d3910ecdc7de63e4f67ce1d4a33955974b602a244fe"
+    },
+    {
+      "name": "finngen_R12_M13_FIBROMYALGIA.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_FIBROMYALGIA.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_FIBROMYALGIA.gz.tbi",
+      "bytes": 1774492,
+      "status": "cached",
+      "sha256": "0dd693deb7f416661717665765bebf5b3ec5a5118251161b3161439dbd2b7e5d"
+    },
+    {
+      "name": "finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz",
+      "bytes": 820020246,
+      "status": "cached",
+      "sha256": "413780238efef7c2130bfbd727709ef18a70bef793b5690d12dcd1b3600e20c4"
+    },
+    {
+      "name": "finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_M13_LOWBACKPAINORANDSCIATICA.gz.tbi",
+      "bytes": 1776935,
+      "status": "cached",
+      "sha256": "8a22cb4b64a0baf70266f2f1d8bf3de169a133a84c1678c80b7cfbe6aa9c485b"
+    },
+    {
+      "name": "finngen_R12_MIGRAINE_TRIPTAN.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_MIGRAINE_TRIPTAN.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_MIGRAINE_TRIPTAN.gz",
+      "bytes": 818858006,
+      "status": "cached",
+      "sha256": "414431db5e3788f62a2d9883ddb90b0a55ed0aed4b9d50179daee1d5ad4b9328"
+    },
+    {
+      "name": "finngen_R12_MIGRAINE_TRIPTAN.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_MIGRAINE_TRIPTAN.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_MIGRAINE_TRIPTAN.gz.tbi",
+      "bytes": 1776586,
+      "status": "cached",
+      "sha256": "542dfd8195c49685e09a3d9a10db9fae4eec8a425edaa58416e4e1b01579ea9c"
+    },
+    {
+      "name": "finngen_R12_PAIN.gz",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_PAIN.gz",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_PAIN.gz",
+      "bytes": 820988965,
+      "status": "cached",
+      "sha256": "bcea155077e82c95e8fb985c8beef8ddc429322a4a9b2c99e9a657d61a0c672d"
+    },
+    {
+      "name": "finngen_R12_PAIN.gz.tbi",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_PAIN.gz.tbi",
+      "path": "C:\\Users\\12963\\.codex\\visualizations\\2026\\12\\03\\01a23c24-ac84-74a3-8dcb-977a6456e6fb\\data\\raw\\finngen_r12\\finngen_R12_PAIN.gz.tbi",
+      "bytes": 1777642,
+      "status": "cached",
+      "sha256": "b83a1edaa8569d37c4401673b67fbb50303c539f4d75d87a308e56603797aad8"
+    }
+  ],
+  "total_bytes": 21719503873
+}

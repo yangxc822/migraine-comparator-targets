@@ -1,0 +1,11 @@
+target_id,approved_symbol,approved_name,biotype,positive_tractability,safety_liabilities,drug_candidate_count,migraine_evidence_count,gene,lead_ids,eQTL_tissues,max_lead_credible_prob,n_mr_comparisons,n_mr_migraine_predominant,n_mr_similar,min_mr_delta_fdr
+ENSG00000141837,CACNA1A,calcium voltage-gated channel subunit alpha1 A,protein_coding,AB:GO CC high conf; AB:UniProt SigP or TMHMM; AB:UniProt loc high conf; PR:Database Ubiquitination; PR:Small Molecule Binder; SM:Approved Drug; SM:Druggable Family; SM:High-Quality Ligand; SM:Structure with Ligand,,11,294,CACNA1A,L09,Whole_Blood,0.922,6,0,6,0.9319503285414412
+ENSG00000112214,FHL5,four and a half LIM domains 5,protein_coding,PR:Database Ubiquitination,,0,53,FHL5,L20,,0.053,0,0,0,
+ENSG00000072952,IRAG1,"inositol 1,4,5-triphosphate receptor associated 1",protein_coding,AB:UniProt SigP or TMHMM; PR:Database Ubiquitination,,0,20,IRAG1,L03,"Brain_Cortex,Whole_Blood",0.24,12,0,12,0.9319503285414412
+ENSG00000123384,LRP1,LDL receptor related protein 1,protein_coding,AB:GO CC high conf; AB:Human Protein Atlas loc; AB:UniProt SigP or TMHMM; AB:UniProt loc med conf; OC:Advanced Clinical; PR:Database Ubiquitination; PR:Half-life Data,,1,98,LRP1,L02,Whole_Blood,0.59,6,0,6,0.9319503285414412
+ENSG00000112137,PHACTR1,phosphatase and actin regulator 1,protein_coding,PR:Half-life Data; SM:Structure with Ligand,,0,65,PHACTR1,L01,"Brain_Cortex,Whole_Blood",0.967,12,0,12,0.9319503285414412
+ENSG00000254093,PINX1,PIN2 (TERF1) interacting telomerase inhibitor 1,protein_coding,PR:Database Ubiquitination,,0,1,PINX1,L11,,0.058,0,0,0,
+ENSG00000142611,PRDM16,PR/SET domain 16,protein_coding,PR:Database Ubiquitination,,0,70,PRDM16,L06,,0.663,0,0,0,
+ENSG00000165476,REEP3,receptor accessory protein 3,protein_coding,AB:UniProt SigP or TMHMM; PR:Database Ubiquitination; PR:Half-life Data,,0,2,REEP3,L14,"Brain_Cortex,Whole_Blood",0.091,12,0,12,0.9319503285414412
+ENSG00000159216,RUNX1,RUNX family transcription factor 1,protein_coding,PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder; SM:High-Quality Ligand; SM:High-Quality Pocket,,0,0,RUNX1,L17,,0.022,0,0,0,
+ENSG00000167074,TEF,"TEF transcription factor, PAR bZIP family member",protein_coding,SM:Structure with Ligand,,0,1,TEF,L07,Whole_Blood,0.118,6,0,6,0.9319503285414412
