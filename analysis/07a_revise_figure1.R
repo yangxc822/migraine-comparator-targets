@@ -28,16 +28,30 @@ panel_label <- function(label, line = 2.0) {
   mtext(label, side = 3, adj = 0, line = line, font = 2, cex = 1.2)
 }
 
-png(
-  file.path(figure_dir, "Figure1_design.png"),
-  width = 8.5,
-  height = 11.2,
-  units = "in",
-  res = 300,
-  pointsize = 14,
-  bg = "white",
-  type = "cairo"
-)
+figure_format <- tolower(Sys.getenv("FIGURE1_FORMAT", unset = "png"))
+if (identical(figure_format, "svg")) {
+  figure_path <- file.path(figure_dir, "Figure1_design.svg")
+  svg(
+    figure_path,
+    width = 8.5,
+    height = 11.2,
+    pointsize = 14,
+    bg = "white",
+    family = "sans"
+  )
+} else {
+  figure_path <- file.path(figure_dir, "Figure1_design.png")
+  png(
+    figure_path,
+    width = 8.5,
+    height = 11.2,
+    units = "in",
+    res = 300,
+    pointsize = 14,
+    bg = "white",
+    type = "cairo"
+  )
+}
 layout(
   matrix(c(1, 2, 3), nrow = 3, byrow = TRUE),
   heights = c(2.7, 4.9, 2.6)
@@ -186,4 +200,4 @@ title(
 )
 dev.off()
 
-cat(file.path(figure_dir, "Figure1_design.png"), "\n")
+cat(figure_path, "\n")

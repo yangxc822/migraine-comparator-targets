@@ -130,7 +130,7 @@ Included:
 
 - Analysis and download scripts
 - Aggregate result tables
-- Publication figures
+- Publication figures in PNG and vector SVG formats
 - Analysis reports and evidence limitations
 - Figure source data and draw.io files
 - Tissue-wide eQTL, multi-instrument MR, and full-locus SuSiE coloc outputs
