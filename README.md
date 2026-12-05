@@ -56,6 +56,15 @@ Key aggregate findings:
 - A source-mismatch raw-data probe using GTEx v8 LRP1 skin eQTL and Choquet
   migraine gave PP.H4 0.144 and PP.H3 0.844; it is not treated as a passed
   positive control because the benchmark used GTEx v10 artery tissue.
+- Two raw GTEx v10 positive controls used established PHACTR1 and LRP1
+  eQTL-migraine pairs.
+- PHACTR1 in artery coronary gave PP.H4 0.999996 and LRP1 in artery tibial gave
+  PP.H4 0.999746, each with one credible set in both datasets.
+- The credible-set leads were identical across QTL and migraine in both pairs:
+  rs9349379 and rs11172113.
+- These controls used portal-exposed significant QTL variants rather than
+  complete GTEx v10 nominal all-pairs files. This boundary is reported in
+  Table S19d.
 
 ## Data sources
 
@@ -103,6 +112,7 @@ python analysis/25_hautakangas_beta_sensitivity.py
 python analysis/26_positive_control_coloc.py
 Rscript analysis/26_positive_control_coloc.R --iterations=10
 Rscript analysis/26_real_positive_control_coloc.R
+Rscript analysis/30_gt_ex_v10_positive_control_susie.R
 python analysis/27_prepare_ldsc_sumstats.py
 python analysis/28_ldsc_genetic_correlation.py
 Rscript analysis/29_genomic_sem_model.R

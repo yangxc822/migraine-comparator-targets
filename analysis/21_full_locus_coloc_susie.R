@@ -11,6 +11,7 @@ arguments <- commandArgs(trailingOnly = TRUE)
 gene_filter <- NULL
 tissue_filter <- NULL
 max_iterations <- 500L
+output_tag <- ""
 for (argument in arguments) {
   if (startsWith(argument, "--gene=")) {
     gene_filter <- toupper(sub("^--gene=", "", argument))
@@ -18,12 +19,27 @@ for (argument in arguments) {
     tissue_filter <- sub("^--tissue=", "", argument)
   } else if (startsWith(argument, "--maxiter=")) {
     max_iterations <- as.integer(sub("^--maxiter=", "", argument))
+  } else if (startsWith(argument, "--tag=")) {
+    output_tag <- sub("^--tag=", "", argument)
   }
 }
 
 input_dir <- file.path(root, "data", "full_locus", "inputs")
-output_dir <- file.path(root, "data", "full_locus", "results")
-ld_dir <- file.path(root, "data", "full_locus", "ld")
+if (nzchar(output_tag) && !grepl("^[A-Za-z0-9_-]+$", output_tag)) {
+  stop("Output tag may contain only letters, numbers, underscores, and hyphens")
+}
+output_base <- if (nzchar(output_tag)) {
+  file.path(root, "data", "full_locus", "results", output_tag)
+} else {
+  file.path(root, "data", "full_locus", "results")
+}
+ld_base <- if (nzchar(output_tag)) {
+  file.path(root, "data", "full_locus", "ld", output_tag)
+} else {
+  file.path(root, "data", "full_locus", "ld")
+}
+output_dir <- output_base
+ld_dir <- ld_base
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(ld_dir, recursive = TRUE, showWarnings = FALSE)
 
@@ -55,11 +71,14 @@ if (!is.null(tissue_filter)) {
 if (!length(all_inputs)) {
   stop("No usable inputs after filters")
 }
-output_suffix <- if (!is.null(gene_filter) && length(gene_filter) == 1L) {
-  paste0("_", gene_filter)
-} else {
-  ""
-}
+output_suffix <- paste0(
+  if (!is.null(gene_filter) && length(gene_filter) == 1L) {
+    paste0("_", gene_filter)
+  } else {
+    ""
+  },
+  if (nzchar(output_tag)) paste0("_", output_tag) else ""
+)
 
 panel <- fread(
   file.path(

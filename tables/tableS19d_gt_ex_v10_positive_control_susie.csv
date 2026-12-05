@@ -1,0 +1,3 @@
+gene,tissue,dataset_id,external_study,status,error,n_common,n_eqtl_credible_sets,n_disease_credible_sets,pp_h4,pp_h3,eqtl_top_variant,disease_top_variant
+PHACTR1,Artery_Coronary,gtex-v10_ge_artery_coronary_ensg00000112137,GCST90000016,ok,,52,1,1,0.999995663856638,4.27126921323571e-06,6:12903725:A:G,6:12903725:A:G
+LRP1,Artery_Tibial,gtex-v10_ge_artery_tibial_ensg00000123384,GCST90000016,ok,,115,1,1,0.999745906445203,0.000254093554802084,12:57133500:T:C,12:57133500:T:C

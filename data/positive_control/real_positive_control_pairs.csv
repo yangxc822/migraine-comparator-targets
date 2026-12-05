@@ -1,0 +1,3 @@
+gene,tissue,outcome_study_id,evidence_source
+LRP1,Colon_Transverse,FINNGEN_R12_G6_MIGRAINE,Open Targets gtex-v10_ge_colon_transverse_ensg00000123384
+PHACTR1,Artery_Tibial,FINNGEN_R12_MIGRAINE_TRIPTAN,Open Targets gtex-v10_ge_artery_tibial_ensg00000112137

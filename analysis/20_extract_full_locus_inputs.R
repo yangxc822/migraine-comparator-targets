@@ -11,6 +11,7 @@ arguments <- commandArgs(trailingOnly = TRUE)
 part <- 1L
 n_parts <- 1L
 gene_filter <- NULL
+positive_controls <- FALSE
 for (argument in arguments) {
   if (startsWith(argument, "--part=")) {
     part <- as.integer(sub("^--part=", "", argument))
@@ -18,6 +19,8 @@ for (argument in arguments) {
     n_parts <- as.integer(sub("^--parts=", "", argument))
   } else if (startsWith(argument, "--gene=")) {
     gene_filter <- toupper(sub("^--gene=", "", argument))
+  } else if (identical(argument, "--positive-controls")) {
+    positive_controls <- TRUE
   }
 }
 stopifnot(part >= 1L, n_parts >= 1L, part <= n_parts)
@@ -29,16 +32,11 @@ metadata <- fread(
   file.path(root, "data", "raw", "eqtl_catalogue_dataset_metadata_r7.tsv")
 )
 
-if (!is.null(gene_filter)) {
-  coloc_tests <- coloc_tests[toupper(gene) %in% gene_filter]
-}
 coloc_tests <- unique(coloc_tests[, .(gene, tissue)])
-setorder(coloc_tests, gene, tissue)
-row_index <- seq_len(nrow(coloc_tests))
-coloc_tests <- coloc_tests[row_index %% n_parts == (part - 1L)]
 
 tissue_to_group <- c(
   Adipose_Subcutaneous = "adipose_subcutaneous",
+  Artery_Aorta = "artery_aorta",
   Artery_Tibial = "artery_tibial",
   Brain_Caudate_basal_ganglia = "brain_caudate",
   Brain_Cerebellum = "brain_cerebellum",
@@ -48,6 +46,7 @@ tissue_to_group <- c(
   Brain_Substantia_nigra = "brain_substantia_nigra",
   Cells_Cultured_fibroblasts = "fibroblast",
   `Cells_EBV-transformed_lymphocytes` = "LCL",
+  Colon_Transverse = "colon_transverse",
   Esophagus_Mucosa = "esophagus_mucosa",
   Nerve_Tibial = "nerve_tibial",
   Pituitary = "pituitary",
@@ -55,6 +54,27 @@ tissue_to_group <- c(
   Testis = "testis",
   Whole_Blood = "blood"
 )
+
+if (positive_controls) {
+  positive_pairs <- fread(
+    file.path(
+      root, "data", "positive_control", "real_positive_control_pairs.csv"
+    )
+  )
+  coloc_tests <- unique(rbind(
+    coloc_tests[, .(gene, tissue)],
+    positive_pairs[, .(gene, tissue)],
+    use.names = TRUE
+  ))
+}
+
+if (!is.null(gene_filter)) {
+  coloc_tests <- coloc_tests[toupper(gene) %in% gene_filter]
+}
+setorder(coloc_tests, gene, tissue)
+row_index <- seq_len(nrow(coloc_tests))
+coloc_tests <- coloc_tests[row_index %% n_parts == (part - 1L)]
+
 missing_tissue_map <- setdiff(unique(coloc_tests$tissue), names(tissue_to_group))
 if (length(missing_tissue_map)) {
   stop("No eQTL Catalogue mapping for: ", paste(missing_tissue_map, collapse = ", "))
@@ -116,7 +136,15 @@ query_eqtl <- function(dataset_id, chromosome, start, stop, target_gene_id) {
     "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/",
     "QTS000015/", dataset_id, "/", dataset_id, ".all.tsv.gz"
   )
-  tabix_file <- TabixFile(base, index = paste0(base, ".tbi"))
+  local_index <- file.path(
+    root, "data", "raw", "eqtl_catalogue_gt_expr",
+    paste0(dataset_id, ".all.tsv.gz.tbi")
+  )
+  tabix_file <- if (file.exists(local_index)) {
+    TabixFile(base, index = local_index)
+  } else {
+    TabixFile(base, index = paste0(base, ".tbi"))
+  }
   chunks <- scanTabix(
     tabix_file,
     param = GRanges(as.character(chromosome), IRanges(start, stop))
