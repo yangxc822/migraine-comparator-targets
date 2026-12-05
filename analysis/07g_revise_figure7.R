@@ -78,16 +78,34 @@ panel_label <- function(label, line = 2.0) {
   mtext(label, side = 3, adj = 0, line = line, font = 2, cex = 1.2)
 }
 
-png(
-  file.path(figure_dir, "Figure7_tissue_mr_coloc.png"),
-  width = 10,
-  height = 13.4,
-  units = "in",
-  res = 300,
-  pointsize = 16,
-  bg = "white",
-  type = "cairo"
-)
+figure_format <- tolower(Sys.getenv("FIGURE7_FORMAT", unset = "png"))
+if (identical(figure_format, "svg")) {
+  figure_path <- file.path(
+    figure_dir, "Figure7_tissue_mr_coloc.svg"
+  )
+  svg(
+    figure_path,
+    width = 10,
+    height = 13.4,
+    pointsize = 16,
+    bg = "white",
+    family = "sans"
+  )
+} else {
+  figure_path <- file.path(
+    figure_dir, "Figure7_tissue_mr_coloc.png"
+  )
+  png(
+    figure_path,
+    width = 10,
+    height = 13.4,
+    units = "in",
+    res = 300,
+    pointsize = 16,
+    bg = "white",
+    type = "cairo"
+  )
+}
 layout(
   matrix(c(1, 2, 3, 4), nrow = 4, byrow = TRUE),
   heights = c(2.6, 3.9, 5.0, 2.3)
@@ -205,54 +223,69 @@ title(
 )
 
 # C. Full-locus colocalisation.
-coloc <- coloc[order(coloc$pp_h4_max, decreasing = TRUE, na.last = TRUE), ]
+coloc$not_estimable <- is.na(coloc$pp_h4_max)
+coloc <- coloc[order(coloc$not_estimable, -coloc$pp_h4_max), ]
 coloc$label <- paste(
   coloc$gene,
   tissue_label(coloc$tissue),
   sep = " | "
 )
+coloc$label[coloc$not_estimable] <- paste0(
+  coloc$label[coloc$not_estimable],
+  " [NE]"
+)
+estimable <- which(!coloc$not_estimable)
+not_estimable <- which(coloc$not_estimable)
 y <- seq_len(nrow(coloc))
 par(mar = c(5.0, 16.0, 3.3, 3.0))
 plot(
-  coloc$pp_h4_max,
-  y,
+  NA,
   xlim = c(0, 1.08),
   ylim = c(0.5, nrow(coloc) + 0.5),
-  pch = 21,
-  cex = 1.15,
-  bg = ifelse(
-    !is.na(coloc$pp_h4_max) & coloc$pp_h4_max >= 0.8,
-    soft$teal,
-    soft$pale_gold
-  ),
-  col = soft$ink,
   yaxt = "n",
   ylab = "",
   xlab = "Maximum PP.H4 across credible-set pairs",
   bty = "l"
 )
-segments(0, y, coloc$pp_h4_max, y, col = soft$blue, lwd = 1.5)
+
+if (length(not_estimable)) {
+  rect(
+    0,
+    min(not_estimable) - 0.45,
+    1.0,
+    max(not_estimable) + 0.45,
+    col = "#F3F3F3",
+    border = NA
+  )
+  text(
+    0.50,
+    mean(not_estimable),
+    "Not estimable: no credible-set pair",
+    cex = 0.78,
+    col = soft$grey
+  )
+}
+
+y_est <- y[estimable]
+segments(
+  0,
+  y_est,
+  coloc$pp_h4_max[estimable],
+  y_est,
+  col = soft$blue,
+  lwd = 1.5
+)
 points(
-  coloc$pp_h4_max,
-  y,
+  coloc$pp_h4_max[estimable],
+  y_est,
   pch = 21,
   cex = 1.15,
   bg = ifelse(
-    !is.na(coloc$pp_h4_max) & coloc$pp_h4_max >= 0.8,
+    coloc$pp_h4_max[estimable] >= 0.8,
     soft$teal,
     soft$pale_gold
   ),
   col = soft$ink
-)
-missing <- is.na(coloc$pp_h4_max)
-points(rep(0.015, sum(missing)), y[missing], pch = 4, cex = 0.9, col = soft$grey)
-text(
-  0.035,
-  y[missing],
-  "not estimable",
-  adj = 0,
-  cex = 0.76,
-  col = soft$grey
 )
 axis(
   2,
@@ -263,6 +296,15 @@ axis(
   tick = FALSE
 )
 abline(v = 0.8, lty = 2, col = soft$rose)
+legend(
+  "bottomright",
+  legend = c("PP.H4 < 0.80", "PP.H4 >= 0.80"),
+  pch = 21,
+  pt.bg = c(soft$pale_gold, soft$teal),
+  col = soft$ink,
+  bty = "n",
+  cex = 0.75
+)
 panel_label("C", 2.0)
 title(
   main = "Full-locus SuSiE colocalisation",
@@ -310,4 +352,4 @@ title(
 )
 dev.off()
 
-cat(file.path(figure_dir, "Figure7_tissue_mr_coloc.png"), "\n")
+cat(figure_path, "\n")
