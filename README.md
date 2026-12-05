@@ -53,6 +53,9 @@ Key aggregate findings:
 - Synthetic `coloc.susie` calibration recovered high PP.H4 in all six estimable
   shared-causal simulations and no high PP.H4 in seven estimable distinct-causal
   simulations.
+- A source-mismatch raw-data probe using GTEx v8 LRP1 skin eQTL and Choquet
+  migraine gave PP.H4 0.144 and PP.H3 0.844; it is not treated as a passed
+  positive control because the benchmark used GTEx v10 artery tissue.
 
 ## Data sources
 
@@ -99,6 +102,7 @@ python analysis/24_l2g_opentargets.py
 python analysis/25_hautakangas_beta_sensitivity.py
 python analysis/26_positive_control_coloc.py
 Rscript analysis/26_positive_control_coloc.R --iterations=10
+Rscript analysis/26_real_positive_control_coloc.R
 python analysis/27_prepare_ldsc_sumstats.py
 python analysis/28_ldsc_genetic_correlation.py
 Rscript analysis/29_genomic_sem_model.R

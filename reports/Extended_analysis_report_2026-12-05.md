@@ -83,6 +83,7 @@
 - The GenomicSEM single-factor model is a sensitivity synthesis, not a causal decomposition.
 - Open Targets positive pairs were used as frozen external benchmarks, not reanalyzed as newly generated raw QTL data.
 - The synthetic coloc.susie calibration is methodological and is not biological evidence.
+- A raw-data source-mismatch probe using GTEx v8 skin LRP1 and Choquet migraine gave PP.H4 0.144 and PP.H3 0.844. PHACTR1 produced no paired credible sets. This does not test the same GTEx v10 tissue pair reported by Open Targets.
 
 ### Output Files
 
@@ -93,6 +94,7 @@
 - `tables/tableS19_positive_control_coloc.csv`
 - `data/positive_control_coloc_simulations.csv`
 - `data/positive_control_coloc_simulation_summary.json`
+- `data/positive_control_real_migraine_coloc.csv`
 - `tables/tableS20_ldsc_genetic_correlations.csv`
 - `data/ldsc_genetic_correlation_matrix.csv`
 - `data/genomic_sem_ldsc_output.RData`
