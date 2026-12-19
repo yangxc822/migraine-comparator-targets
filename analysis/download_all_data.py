@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 MANIFEST = ROOT / "data" / "download_manifest.json"
-CURL = r"C:\Windows\System32\curl.exe"
+CURL = "curl"
 
 
 FINNGEN_CODES = [
@@ -194,7 +194,7 @@ def download(task: dict) -> dict:
         status = "downloaded"
     record = {
         **task,
-        "path": str(target),
+        "path": target.relative_to(ROOT).as_posix(),
         "bytes": target.stat().st_size,
         "status": status,
     }

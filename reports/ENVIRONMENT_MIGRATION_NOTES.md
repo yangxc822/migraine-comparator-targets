@@ -16,4 +16,4 @@ The installed LDSC 2.0.1 package required compatibility adjustments for the inst
 
 These adjustments affect parsing and RNG compatibility, not the LDSC regression formulas.
 
-The official reference archives are in `reference_inputs/`. Full raw FinnGen, GTEx, eQTL Catalogue, Open Targets, ChEMBL, and ClinicalTrials.gov snapshots are not duplicated. Their source locations and retrieval manifests are in `aggregate_data/`.
+The official reference archives are in `reference_inputs/`. Full raw FinnGen, GTEx, eQTL Catalogue, Open Targets, ChEMBL, and ClinicalTrials.gov snapshots are not duplicated. Their source locations and retrieval manifests are in `data/`.

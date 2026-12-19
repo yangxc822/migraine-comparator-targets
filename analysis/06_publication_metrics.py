@@ -36,7 +36,7 @@ def main() -> None:
     mr_contrasts = pd.read_csv(DATA / "target_cis_mr_comparisons.csv")
     external = pd.read_csv(TABLES / "table5_external_replication.csv")
     trials = pd.read_csv(DATA / "clinicaltrials_stop_audit.csv")
-    anchors = pd.read_csv(TABLES / "tableS6_pathway_anchors.csv")
+    anchors = pd.read_csv(TABLES / "tableS4_pathway_anchors.csv")
 
     valid_comparisons = comparisons[comparisons["available"].fillna(False)].copy()
     relation_counts = (

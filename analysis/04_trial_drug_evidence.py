@@ -114,7 +114,7 @@ def main() -> None:
     summary.to_csv(TABLES / "table4_trial_stop_summary.csv", index=False)
 
     safety = trials[trials["reason_category"] == "Safety or toxicity"].copy()
-    safety.to_csv(TABLES / "tableS4_trial_safety_audit.csv", index=False)
+    safety.to_csv(TABLES / "trial_safety_audit.csv", index=False)
 
     con = sqlite3.connect(CHEMBL_DB)
     con.row_factory = sqlite3.Row
@@ -148,7 +148,7 @@ def main() -> None:
             )
     con.close()
     pd.DataFrame(drug_rows).to_csv(
-        TABLES / "tableS5_chembl_drug_targets.csv", index=False
+        TABLES / "chembl_drug_targets.csv", index=False
     )
 
     print(summary.to_string(index=False))

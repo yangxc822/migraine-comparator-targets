@@ -86,7 +86,7 @@ def main() -> None:
         )
 
     control = pd.DataFrame(rows)
-    control.to_csv(TABLES / "tableS6_pathway_anchors.csv", index=False)
+    control.to_csv(TABLES / "tableS4_pathway_anchors.csv", index=False)
 
     summary = {
         "anchors": len(control),
@@ -98,7 +98,7 @@ def main() -> None:
         ),
     }
     pd.DataFrame([summary]).to_csv(
-        TABLES / "tableS7_pathway_anchor_summary.csv", index=False
+        TABLES / "pathway_anchor_summary_analysis.csv", index=False
     )
     print(control.to_string(index=False))
 

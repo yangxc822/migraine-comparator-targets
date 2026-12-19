@@ -4,7 +4,7 @@ data_dir <- file.path(root, "data")
 figure_dir <- file.path(root, "figures")
 
 screen <- read.csv(
-  file.path(table_dir, "tableS8_tissue_eqtl_screen.csv"),
+  file.path(table_dir, "tissue_eqtl_screen.csv"),
   stringsAsFactors = FALSE
 )
 mr <- read.csv(

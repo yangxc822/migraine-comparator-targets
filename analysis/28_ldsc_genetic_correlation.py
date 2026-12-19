@@ -139,7 +139,7 @@ def main() -> None:
 
     detail = pd.DataFrame(rows)
     detail.to_csv(DATA / "ldsc_genetic_correlations.csv", index=False)
-    detail.to_csv(TABLES / "tableS20_ldsc_genetic_correlations.csv", index=False)
+    detail.to_csv(TABLES / "tableS11_ldsc_genetic_correlations.csv", index=False)
 
     n = len(endpoints)
     index = {code: i for i, code in enumerate(endpoints)}

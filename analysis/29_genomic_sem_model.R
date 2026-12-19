@@ -66,7 +66,7 @@ save(fit, file = file.path(root, "data", "genomic_sem_fit.RData"))
 results <- as.data.frame(fit$results)
 write.csv(
   results,
-  file.path(root, "tables", "tableS21_genomic_sem_model.csv"),
+  file.path(root, "tables", "tableS12_genomicsem_model.csv"),
   row.names = FALSE
 )
 

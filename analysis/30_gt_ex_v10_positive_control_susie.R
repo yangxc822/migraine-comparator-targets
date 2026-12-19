@@ -386,7 +386,7 @@ fwrite(
   result,
   file.path(
     root, "tables",
-    "tableS19d_gt_ex_v10_positive_control_susie.csv"
+    "tableS10d_raw_gtex_v10_positive_controls.csv"
   )
 )
 print(result)

@@ -2,7 +2,7 @@ root <- normalizePath(getwd(), mustWork = TRUE)
 figure_dir <- file.path(root, "figures")
 
 screen <- read.csv(
-  file.path(root, "tables", "tableS8_tissue_eqtl_screen.csv"),
+  file.path(root, "tables", "tissue_eqtl_screen.csv"),
   stringsAsFactors = FALSE
 )
 mr <- read.csv(

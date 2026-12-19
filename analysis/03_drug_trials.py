@@ -101,7 +101,7 @@ def main() -> None:
     summary.to_csv(TABLES / "table4_trial_stop_summary.csv", index=False)
 
     safety = frame[frame["reason_category"] == "Safety or toxicity"].copy()
-    safety.to_csv(TABLES / "tableS4_trial_safety_audit.csv", index=False)
+    safety.to_csv(TABLES / "trial_safety_audit.csv", index=False)
     print(summary.to_string(index=False))
     print("\nSafety-toxicity records:")
     print(safety[["nct_id", "interventions", "target", "reason"]].to_string(index=False))

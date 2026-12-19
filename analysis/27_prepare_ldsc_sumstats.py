@@ -85,7 +85,7 @@ def write_ldsc_sumstats(
         "phenocode": code,
         "N": total_n,
         "matched_hm3_snps": int(len(frame)),
-        "output": str(output),
+        "output": output.relative_to(ROOT).as_posix(),
     }
 
 

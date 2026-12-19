@@ -168,7 +168,7 @@ def main() -> None:
     detail = pd.DataFrame(target_rows)
     lead_l2g = pd.DataFrame(lead_rows)
     detail.to_csv(DATA / "l2g_opentargets_predictions.csv", index=False)
-    lead_l2g.to_csv(TABLES / "tableS16_l2g_annotations.csv", index=False)
+    lead_l2g.to_csv(TABLES / "tableS7_l2g_annotations.csv", index=False)
 
     summary = {}
     for study_label in STUDIES:

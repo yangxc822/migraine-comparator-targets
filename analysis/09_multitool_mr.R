@@ -8,7 +8,7 @@ tables_dir <- file.path(root, "tables")
 data_dir <- file.path(root, "data")
 
 screen <- read.csv(
-  file.path(tables_dir, "tableS8_tissue_eqtl_screen.csv"),
+  file.path(tables_dir, "tissue_eqtl_screen.csv"),
   stringsAsFactors = FALSE
 )
 candidates <- read.csv(
@@ -341,7 +341,7 @@ summaries <- lapply(split(results, paste(results$gene, results$tissue)), functio
 summary <- do.call(rbind, summaries)
 write.csv(
   summary,
-  file.path(tables_dir, "tableS10_multitool_mr_primary.csv"),
+  file.path(tables_dir, "multitool_mr_primary.csv"),
   row.names = FALSE
 )
 

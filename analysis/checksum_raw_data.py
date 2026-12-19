@@ -18,8 +18,8 @@ def sha256(path: Path) -> dict:
         while chunk := handle.read(8 * 1024 * 1024):
             digest.update(chunk)
     return {
-        "path": str(path),
-        "relative_path": str(path.relative_to(RAW)),
+        "path": path.relative_to(ROOT).as_posix(),
+        "relative_path": path.relative_to(RAW).as_posix(),
         "bytes": path.stat().st_size,
         "sha256": digest.hexdigest(),
     }

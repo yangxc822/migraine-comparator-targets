@@ -22,7 +22,7 @@ external <- read.csv(file.path(table_dir, "table5_external_replication.csv"),
                      stringsAsFactors = FALSE)
 trials <- read.csv(file.path(table_dir, "table4_trial_stop_summary.csv"),
                    stringsAsFactors = FALSE)
-trial_cases <- read.csv(file.path(table_dir, "tableS4_trial_safety_audit.csv"),
+trial_cases <- read.csv(file.path(table_dir, "trial_safety_audit.csv"),
                         stringsAsFactors = FALSE)
 
 soft <- list(

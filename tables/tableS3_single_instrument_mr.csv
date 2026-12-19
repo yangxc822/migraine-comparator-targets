@@ -1,0 +1,100 @@
+﻿Gene,Lead,Tissue,eQTL variant,F,Outcome,MR beta,SE,P
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Anxiety disorder,0.03,0.12,0.809
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Depression,0.02,0.12,0.844
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Other headache,0.01,0.12,0.906
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Migraine,0.06,0.12,0.615
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Migraine without aura,0.08,0.12,0.515
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Migraine with aura,0.08,0.12,0.542
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Irritable bowel syndrome,0.02,0.12,0.847
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Fibromyalgia,-0.01,0.12,0.937
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Low back pain or sciatica,-0.03,0.12,0.804
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Triptan-purchase migraine,0.02,0.12,0.870
+CACNA1A,L09,Whole Blood,chr19_13203818_T_C_b38,64.57,Broad pain,0.00,0.12,0.989
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Anxiety disorder,-0.11,0.13,0.386
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Depression,-0.02,0.13,0.871
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Other headache,-0.04,0.13,0.785
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Migraine,0.03,0.13,0.831
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Migraine without aura,0.04,0.13,0.742
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Migraine with aura,-0.00,0.13,0.999
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Irritable bowel syndrome,-0.06,0.13,0.650
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Fibromyalgia,-0.12,0.13,0.384
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Low back pain or sciatica,-0.05,0.13,0.723
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Triptan-purchase migraine,0.03,0.13,0.830
+IRAG1,L03,Brain Cortex,chr11_10715755_C_G_b38,58.02,Broad pain,-0.02,0.13,0.882
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Anxiety disorder,-0.04,0.18,0.820
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Depression,-0.01,0.18,0.958
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Other headache,-0.29,0.18,0.117
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Migraine,-0.12,0.18,0.482
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Migraine without aura,0.31,0.18,0.088
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Migraine with aura,-0.16,0.18,0.381
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Irritable bowel syndrome,-0.29,0.18,0.116
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Fibromyalgia,-0.42,0.19,0.028
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Low back pain or sciatica,-0.20,0.18,0.269
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Triptan-purchase migraine,-0.05,0.18,0.756
+IRAG1,L03,Whole Blood,chr11_10555304_C_T_b38,32.34,Broad pain,-0.02,0.18,0.893
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Anxiety disorder,0.17,0.25,0.503
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Depression,-0.03,0.25,0.910
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Other headache,0.02,0.25,0.936
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Migraine,-0.16,0.25,0.522
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Migraine without aura,-0.21,0.25,0.403
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Migraine with aura,-0.26,0.26,0.318
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Irritable bowel syndrome,0.14,0.25,0.588
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Fibromyalgia,-0.08,0.25,0.746
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Low back pain or sciatica,0.06,0.25,0.798
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Triptan-purchase migraine,-0.27,0.26,0.296
+LRP1,L02,Whole Blood,chr12_57386159_G_GCAGCCCTCA_b38,16.24,Broad pain,0.11,0.25,0.667
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Anxiety disorder,-0.03,0.19,0.880
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Depression,0.03,0.19,0.886
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Other headache,-0.08,0.19,0.678
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Migraine,0.07,0.19,0.728
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Migraine without aura,0.11,0.19,0.571
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Migraine with aura,0.14,0.19,0.488
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Irritable bowel syndrome,0.05,0.19,0.779
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Fibromyalgia,-0.16,0.20,0.426
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Low back pain or sciatica,0.04,0.19,0.829
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Triptan-purchase migraine,0.02,0.19,0.936
+PHACTR1,L01,Brain Cortex,chr6_13258252_G_C_b38,26.79,Broad pain,-0.04,0.19,0.817
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Anxiety disorder,-0.03,0.11,0.800
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Depression,-0.04,0.11,0.744
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Other headache,-0.06,0.11,0.594
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Migraine,0.06,0.11,0.613
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Migraine without aura,0.11,0.11,0.349
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Migraine with aura,0.01,0.11,0.962
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Irritable bowel syndrome,0.05,0.11,0.636
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Fibromyalgia,-0.39,0.12,0.001
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Low back pain or sciatica,-0.08,0.11,0.497
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Triptan-purchase migraine,0.01,0.11,0.946
+PHACTR1,L01,Whole Blood,chr6_13194545_A_T_b38,78.13,Broad pain,-0.04,0.11,0.707
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Anxiety disorder,-0.01,0.18,0.972
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Depression,0.03,0.18,0.869
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Other headache,0.11,0.18,0.554
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Migraine,0.20,0.19,0.280
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Migraine without aura,0.31,0.19,0.105
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Migraine with aura,0.26,0.19,0.167
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Irritable bowel syndrome,-0.00,0.18,0.990
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Fibromyalgia,0.18,0.19,0.331
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Low back pain or sciatica,0.07,0.18,0.710
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Triptan-purchase migraine,0.15,0.18,0.429
+REEP3,L14,Brain Cortex,chr10_63173017_G_C_b38,30.09,Broad pain,0.00,0.18,0.987
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Anxiety disorder,-0.06,0.23,0.780
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Depression,0.06,0.23,0.808
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Other headache,0.27,0.23,0.242
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Migraine,0.44,0.25,0.077
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Migraine without aura,0.58,0.26,0.027
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Migraine with aura,0.53,0.26,0.039
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Irritable bowel syndrome,-0.10,0.23,0.653
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Fibromyalgia,0.38,0.24,0.119
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Low back pain or sciatica,0.12,0.23,0.593
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Triptan-purchase migraine,0.32,0.24,0.176
+REEP3,L14,Whole Blood,chr10_63448892_G_A_b38,19.56,Broad pain,0.03,0.23,0.897
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Anxiety disorder,0.05,0.08,0.549
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Depression,0.07,0.08,0.360
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Other headache,0.01,0.08,0.916
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Migraine,0.08,0.08,0.318
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Migraine without aura,0.14,0.08,0.066
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Migraine with aura,0.05,0.08,0.553
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Irritable bowel syndrome,0.03,0.08,0.729
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Fibromyalgia,-0.05,0.08,0.540
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Low back pain or sciatica,0.00,0.08,0.976
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Triptan-purchase migraine,0.08,0.08,0.282
+TEF,L07,Whole Blood,chr22_41381909_T_C_b38,172.97,Broad pain,-0.01,0.08,0.885

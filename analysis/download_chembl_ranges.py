@@ -17,7 +17,7 @@ URL = (
 TOTAL_SIZE = 5_764_252_857
 WORKERS = 8
 CHUNK_SIZE = 200 * 1024 * 1024
-CURL = r"C:\Windows\System32\curl.exe"
+CURL = "curl"
 
 
 def ranges():

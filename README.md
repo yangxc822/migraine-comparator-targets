@@ -19,8 +19,9 @@ Key aggregate findings:
 - 126 primary lead-comparator contrasts, with 110 migraine-predominant,
   11 similar, and five power-limited.
 - No comparator-predominant contrast after false discovery rate control.
-- Comparator-correlation stress tests from 0 to 0.95 retained the same 17
-  original Tier 1/2 regions, although exact labels changed at high correlation.
+- Comparator-correlation stress tests from 0 to 0.95 retained all 17 original
+  Tier 1/2 members, although the total Tier 1/2 set expanded to 18-19 regions
+  and exact labels changed at high correlation.
 - 17 Tier 1 or Tier 2 regions among 19 non-MHC primary leads.
 - 14 exact external RSID matches, all with concordant direction.
 - Ten annotated protein-coding genes, six with usable cis-eQTL instruments.
@@ -38,7 +39,11 @@ Key aggregate findings:
   observed.
 - Five safety or toxicity records among 174 stopped studies.
 
-## Extended sensitivity analyses
+## Subsequently added sensitivity analyses
+
+The analyses in this section were subsequently added as sensitivity analyses
+after the originally planned comparator-first analysis. They were not used to
+define the original Tier 1/2 region set.
 
 - Open Targets L2G mapped 19 primary leads to 17 FinnGen R12 migraine credible sets.
 - Four leads had a top L2G score above 0.80; six predicted leads changed from

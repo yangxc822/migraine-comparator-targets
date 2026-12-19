@@ -9,7 +9,7 @@ from common import DATA, TABLES
 
 
 def main():
-    screen = pd.read_csv(TABLES / "tableS8_tissue_eqtl_screen.csv")
+    screen = pd.read_csv(TABLES / "tissue_eqtl_screen.csv")
     mr = pd.read_csv(DATA / "multitool_mr_results.csv")
     specificity = pd.read_csv(DATA / "multitool_mr_specificity.csv")
     full_locus_coloc_path = (

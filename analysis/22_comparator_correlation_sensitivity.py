@@ -213,10 +213,10 @@ def main() -> None:
         DATA / "comparator_correlation_sensitivity.csv", index=False
     )
     lead_output.to_csv(
-        TABLES / "tableS13_comparator_correlation_tiers.csv", index=False
+        TABLES / "comparator_correlation_tiers.csv", index=False
     )
     summary_output.to_csv(
-        TABLES / "tableS14_comparator_correlation_summary.csv", index=False
+        TABLES / "tableS6_comparator_correlation_sensitivity.csv", index=False
     )
     (DATA / "comparator_correlation_sensitivity.json").write_text(
         json.dumps(

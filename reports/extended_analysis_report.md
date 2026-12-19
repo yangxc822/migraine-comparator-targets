@@ -79,9 +79,9 @@ missing credible set is not proof that no causal effect exists.
 
 ## Machine-readable outputs
 
-- `tables/tableS8_tissue_eqtl_screen.csv`
-- `tables/tableS9_tissue_eqtl_summary.csv`
-- `tables/tableS10_multitool_mr_primary.csv`
+- `tables/tissue_eqtl_screen.csv`
+- `tables/tissue_eqtl_summary.csv`
+- `tables/multitool_mr_primary.csv`
 - `tables/table6_extended_target_evidence.csv`
 - `data/multitool_mr_results.csv`
 - `data/multitool_mr_specificity.csv`

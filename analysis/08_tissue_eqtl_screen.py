@@ -69,7 +69,7 @@ def main() -> None:
     result = pd.DataFrame(rows).sort_values(
         ["tissue_role", "gene", "min_p"], ascending=[True, True, True]
     )
-    result.to_csv(TABLES / "tableS8_tissue_eqtl_screen.csv", index=False)
+    result.to_csv(TABLES / "tissue_eqtl_screen.csv", index=False)
 
     summary = (
         result.groupby(["tissue_role", "gene"])
@@ -81,7 +81,7 @@ def main() -> None:
         )
         .reset_index()
     )
-    summary.to_csv(TABLES / "tableS9_tissue_eqtl_summary.csv", index=False)
+    summary.to_csv(TABLES / "tissue_eqtl_summary.csv", index=False)
     print(
         f"Gene-tissue pairs={len(result)}; "
         f"priority={int((result['tissue_role'] == 'priority').sum())}; "

@@ -146,6 +146,6 @@ fwrite(
 )
 fwrite(
   result,
-  file.path(root, "tables", "tableS19c_real_positive_control_coloc.csv")
+  file.path(root, "tables", "tableS10c_attempted_raw_reanalysis.csv")
 )
 print(result)

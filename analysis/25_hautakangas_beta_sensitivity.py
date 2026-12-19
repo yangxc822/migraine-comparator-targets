@@ -294,7 +294,7 @@ def main() -> None:
         mapped = map_hautakangas_locus(lead, haut_leads, regions)
         mapping_rows.append({"lead_id": lead["lead_id"], **mapped})
     mapping = pd.DataFrame(mapping_rows)
-    mapping.to_csv(TABLES / "tableS17_hautakangas_locus_mapping.csv", index=False)
+    mapping.to_csv(TABLES / "tableS8_hautakangas_locus_mapping.csv", index=False)
 
     contrasts, tiers = run_sensitivity(
         comparisons, mapping, leads, exact_only=False
@@ -325,7 +325,7 @@ def main() -> None:
         DATA / "hautakangas_beta_sensitivity_contrasts.csv", index=False
     )
     tiers.to_csv(
-        TABLES / "tableS18_hautakangas_beta_sensitivity_tiers.csv", index=False
+        TABLES / "tableS9_hautakangas_beta_sensitivity.csv", index=False
     )
 
     exact_contrasts, exact_tiers = run_sensitivity(

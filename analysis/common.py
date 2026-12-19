@@ -17,7 +17,7 @@ TABLES = ROOT / "tables"
 FIGURES = ROOT / "figures"
 
 USER_AGENT = "Migraine-specificity research; academic secondary analysis"
-CURL = r"C:\Windows\System32\curl.exe"
+CURL = "curl"
 
 
 def fetch_bytes(url: str, retries: int = 5, timeout: int = 120) -> bytes:

@@ -40,12 +40,12 @@
       "sha256": "89e8f9547f9adb2e2aa9e2b6e15857f19384d5cbe6cb34c4d40a130273c58dfe"
     },
     {
-      "path": "tables/tableS13_comparator_correlation_tiers.csv",
+      "path": "tables/comparator_correlation_tiers.csv",
       "bytes": 6544,
       "sha256": "5fbf806d3717a3b8b02659c89fac844d73481bd78155975fae7aa53f2fdefa1e"
     },
     {
-      "path": "tables/tableS14_comparator_correlation_summary.csv",
+      "path": "tables/tableS6_comparator_correlation_sensitivity.csv",
       "bytes": 441,
       "sha256": "aa785484fa9c1a3ee41e57a8703d6b3940331017cb63377bfe4948b8cf8f293b"
     },
@@ -205,12 +205,12 @@
       "sha256": "21dbf87f6f0b3249aed841baf7906103a0a3fc65803754f0e69e15a53be1b9fd"
     },
     {
-      "path": "data/full_locus/results/full_locus_coloc_susie_pairs.csv",
+      "path": "data/full_locus_results/full_locus_coloc_susie_pairs.csv",
       "bytes": 7796,
       "sha256": "e22755a20a8523bb52231a9240a9a57c2e96b7bec1ae88cdaef2aae24fe618fd"
     },
     {
-      "path": "data/full_locus/results/full_locus_coloc_susie_summary.csv",
+      "path": "data/full_locus_results/full_locus_coloc_susie_summary.csv",
       "bytes": 6613,
       "sha256": "6d7251a78adb988089b824a28b9e200e361bcc3f0153a141e663faf3365408e9"
     }

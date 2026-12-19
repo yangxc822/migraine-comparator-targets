@@ -61,7 +61,7 @@ def load_tissue_pairs(tissue: str, candidate_ids: set[str]):
 
 
 def main():
-    screen = pd.read_csv(TABLES / "tableS8_tissue_eqtl_screen.csv")
+    screen = pd.read_csv(TABLES / "tissue_eqtl_screen.csv")
     leads = pd.read_csv(TABLES / "table3_locus_specificity_summary.csv")
     candidates = pd.read_csv(TABLES / "table4_candidate_targets.csv")
     candidates["lead_id"] = candidates["lead_ids"].str.split(",").str[0]

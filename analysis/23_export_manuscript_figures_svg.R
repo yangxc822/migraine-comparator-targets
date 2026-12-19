@@ -1,9 +1,5 @@
 root <- normalizePath(getwd(), mustWork = TRUE)
-svg_dir <- file.path(
-  "C:/Users/12963/Desktop/1203",
-  "migraine_comparator_targets_output",
-  "figures svg"
-)
+svg_dir <- file.path(root, "figures", "svg")
 dir.create(svg_dir, recursive = TRUE, showWarnings = FALSE)
 
 # The original figure scripts call png() with a fixed filename. Redirect that

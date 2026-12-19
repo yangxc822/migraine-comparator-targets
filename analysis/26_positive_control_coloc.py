@@ -122,7 +122,7 @@ def main() -> None:
     positives = positives.sort_values("pp_h4", ascending=False)
     positives.drop_duplicates(
         subset=["target_symbol", "outcome_study_id"], keep="first"
-    ).to_csv(TABLES / "tableS19_positive_control_coloc.csv", index=False)
+    ).to_csv(TABLES / "tableS10_positive_qtl_coloc_examples.csv", index=False)
     summary = {
         "targets_queried": int(candidates["target_id"].nunique()),
         "migraine_context_pairs": int(len(detail)),

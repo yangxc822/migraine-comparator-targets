@@ -11,7 +11,7 @@
 - **ID**: JHP-extended-analyses-20261205
 - **Type**: analysis
 - **Status**: completed
-- **Working Directory**: `C:\Users\12963\.codex\visualizations\2026\12\03\01a23c24-ac84-74a3-8dcb-977a6456e6fb`
+- **Working Directory**: repository root
 - **Commands**:
   - `py analysis/24_l2g_opentargets.py`
   - `py analysis/25_hautakangas_beta_sensitivity.py`
@@ -87,18 +87,18 @@
 
 ### Output Files
 
-- `tables/tableS16_l2g_annotations.csv`
-- `tables/tableS17_hautakangas_locus_mapping.csv`
-- `tables/tableS18_hautakangas_beta_sensitivity_tiers.csv`
+- `tables/tableS7_l2g_annotations.csv`
+- `tables/tableS8_hautakangas_locus_mapping.csv`
+- `tables/tableS9_hautakangas_beta_sensitivity.csv`
 - `data/hautakangas_beta_sensitivity_contrasts.csv`
-- `tables/tableS19_positive_control_coloc.csv`
+- `tables/tableS10_positive_qtl_coloc_examples.csv`
 - `data/positive_control_coloc_simulations.csv`
 - `data/positive_control_coloc_simulation_summary.json`
 - `data/positive_control_real_migraine_coloc.csv`
-- `tables/tableS20_ldsc_genetic_correlations.csv`
+- `tables/tableS11_ldsc_genetic_correlations.csv`
 - `data/ldsc_genetic_correlation_matrix.csv`
 - `data/genomic_sem_ldsc_output.RData`
-- `tables/tableS21_genomic_sem_model.csv`
+- `tables/tableS12_genomicsem_model.csv`
 - `data/genomic_sem_summary.json`
 
 ### Reproducibility
