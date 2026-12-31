@@ -1,3 +1,3 @@
-﻿Scenario,Runs,Estimable,PP.H4>=0.8,PP.H4>=0.5,PP.H3>=0.8
-Shared causal,10,6,6,6,6
-Distinct causal,10,7,0,0,6
+Scenario,Runs,Estimable,Any pair PP.H4>=0.8,Any pair PP.H4>=0.5,Any pair PP.H3>=0.8,Same pair PP.H4>=0.8 and PP.H3>=0.8
+Shared causal,10,6,6,6,6,0
+Distinct causal,10,7,0,0,6,0

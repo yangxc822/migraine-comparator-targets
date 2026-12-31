@@ -97,11 +97,19 @@ run_one <- function(shared) {
     ))
   }
   summary <- as.data.table(coloc_fit$summary)
+  max_h4 <- which.max(summary$PP.H4.abf)
+  max_h3 <- which.max(summary$PP.H3.abf)
   data.table(
     status = "ok",
     error = NA_character_,
     pp_h4 = max(summary$PP.H4.abf, na.rm = TRUE),
+    pp_h3_at_max_h4 = summary$PP.H3.abf[max_h4],
     pp_h3 = max(summary$PP.H3.abf, na.rm = TRUE),
+    pp_h4_at_max_h3 = summary$PP.H4.abf[max_h3],
+    same_pair_both_ge_0_8 = any(
+      summary$PP.H4.abf >= 0.8 & summary$PP.H3.abf >= 0.8,
+      na.rm = TRUE
+    ),
     n_pairs = nrow(summary)
   )
 }
@@ -125,7 +133,12 @@ summarise <- function(block) {
     estimable = nrow(ok),
     pp_h4_ge_0_8 = if (nrow(ok)) sum(ok$pp_h4 >= 0.8) else 0L,
     pp_h4_ge_0_5 = if (nrow(ok)) sum(ok$pp_h4 >= 0.5) else 0L,
-    pp_h3_ge_0_8 = if (nrow(ok)) sum(ok$pp_h3 >= 0.8) else 0L
+    pp_h3_ge_0_8 = if (nrow(ok)) sum(ok$pp_h3 >= 0.8) else 0L,
+    same_pair_both_ge_0_8 = if (nrow(ok)) {
+      sum(ok$same_pair_both_ge_0_8, na.rm = TRUE)
+    } else {
+      0L
+    }
   )
 }
 summary <- list(

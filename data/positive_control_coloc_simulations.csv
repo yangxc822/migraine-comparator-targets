@@ -1,21 +1,21 @@
-simulation,scenario,status,error,pp_h4,pp_h3,n_pairs
-1,shared_causal,ok,,1,0.999999999854921,6
-2,shared_causal,ok,,1,0.999999999993378,9
-3,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
-4,shared_causal,ok,,1,1,9
-5,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
-6,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
-7,shared_causal,ok,,0.999999999999943,0.999999999999986,6
-8,shared_causal,ok,,1,0.999999988350268,6
-9,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
-10,shared_causal,ok,,1,0.999999999450296,4
-1,distinct_causal,ok,,2.14842855738459e-21,1,6
-2,distinct_causal,ok,,0.029152378937284,0.999999877215324,6
-3,distinct_causal,ok,,1.25095168329634e-13,1,9
-4,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
-5,distinct_causal,ok,,0.0184285922561976,0.422341626791935,3
-6,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
-7,distinct_causal,ok,,2.00575529918722e-09,1,9
-8,distinct_causal,ok,,4.23295951153087e-07,1,12
-9,distinct_causal,ok,,1.13361318861208e-16,1,9
-10,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,
+simulation,scenario,status,error,pp_h4,pp_h3_at_max_h4,pp_h3,pp_h4_at_max_h3,same_pair_both_ge_0_8,n_pairs
+1,shared_causal,ok,,1,1.70530256582463e-16,0.999999999854921,1.45072734501855e-10,FALSE,6
+2,shared_causal,ok,,1,0,0.999999999993378,6.62686460880692e-12,FALSE,9
+3,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
+4,shared_causal,ok,,1,0,1,4.79643056734386e-18,FALSE,9
+5,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
+6,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
+7,shared_causal,ok,,0.999999999999943,4.13820089323788e-14,0.999999999999986,9.25949559733286e-15,FALSE,6
+8,shared_causal,ok,,1,1.04591890704979e-14,0.999999988350268,1.16497267709053e-08,FALSE,6
+9,shared_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
+10,shared_causal,ok,,1,0,0.999999999450296,5.4970084415202e-10,FALSE,4
+1,distinct_causal,ok,,2.14842855738459e-21,1,1,4.94803927053126e-36,FALSE,6
+2,distinct_causal,ok,,0.029152378937284,0.413203549992445,0.999999877215324,1.72271201615279e-09,FALSE,6
+3,distinct_causal,ok,,1.25095168329634e-13,0.99999999999585,1,1.28466241106427e-47,FALSE,9
+4,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
+5,distinct_causal,ok,,0.0184285922561976,0.419689283372851,0.422341626791935,0.012233727390259,FALSE,3
+6,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
+7,distinct_causal,ok,,2.00575529918722e-09,0.999999963292908,1,2.39760889456038e-25,FALSE,9
+8,distinct_causal,ok,,4.23295951153087e-07,0.999996385563515,1,2.91672560506927e-21,FALSE,12
+9,distinct_causal,ok,,1.13361318861208e-16,1,1,6.29780919041258e-94,FALSE,9
+10,distinct_causal,no_credible_set_pair,No credible-set pair from the fitted models,,,,,,
