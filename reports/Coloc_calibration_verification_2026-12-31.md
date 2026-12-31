@@ -10,7 +10,7 @@ LD matrix, and ten simulations for each causal configuration.
 - Shared causal: 6 of 10 runs produced credible-set pairs. All 6 had at least
   one credible-set pair with PP.H4 >= 0.80.
 - In every estimable shared-causal run, PP.H3 at the maximum-PP.H4 pair was
-  effectively zero (the maximum observed value was 1.71e-16). The cross-pair
+  effectively zero (the maximum observed value was 4.14e-14). The cross-pair
   maximum PP.H3 was >= 0.80 in 6 runs, but always arose from a different
   credible-set pair.
 - No shared-causal run had PP.H4 >= 0.80 and PP.H3 >= 0.80 in the same
