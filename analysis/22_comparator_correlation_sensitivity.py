@@ -62,9 +62,11 @@ def build_scenario(
     scenario: str,
 ) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
     frame = comparisons.copy()
-    frame["rho_aligned"] = rho_raw * (
-        frame["primary_beta"] * frame["comparator_beta"]
-    ).map(lambda value: 1.0 if value >= 0 else -1.0)
+    # delta = abs(primary) - sign(primary) * comparator, which equals
+    # sign(primary) * (primary - comparator). Since the multiplying sign is
+    # squared when forming the variance, the covariance term uses rho_raw
+    # directly and does not reverse sign for any beta-sign configuration.
+    frame["rho_aligned"] = rho_raw
     frame["delta_var_adjusted"] = (
         frame["primary_se"] ** 2
         + frame["comparator_se"] ** 2
@@ -223,9 +225,11 @@ def main() -> None:
             {
                 "method": (
                     "Sensitivity grid for the correlation between unaligned "
-                    "migraine and comparator log-odds estimates. The aligned "
-                    "correlation reverses sign when the two raw effects have the "
-                    "same direction."
+                    "migraine and comparator log-odds estimates. The direction-"
+                    "aligned delta equals sign(primary_beta) times "
+                    "(primary_beta - comparator_beta); the squared sign factor "
+                    "is one, so every scenario uses rho_raw directly in "
+                    "Var(delta)."
                 ),
                 "rho_scenarios": RHO_SCENARIOS,
                 "summary": summary_rows,

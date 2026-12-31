@@ -1,5 +1,5 @@
 {
-  "method": "Sensitivity grid for the correlation between unaligned migraine and comparator log-odds estimates. The aligned correlation reverses sign when the two raw effects have the same direction.",
+  "method": "Sensitivity grid for the correlation between unaligned migraine and comparator log-odds estimates. The direction-aligned delta equals sign(primary_beta) times (primary_beta - comparator_beta); the squared sign factor is one, so every scenario uses rho_raw directly in Var(delta).",
   "rho_scenarios": [
     0.0,
     0.25,
