@@ -24,3 +24,8 @@ Integrity records:
 The analysis used region-level queries against the phased 30x GRCh38 1000
 Genomes data. No local workstation path is required; scripts resolve paths
 relative to the extracted package root.
+
+Disease- and phenotype-association analyses used aggregate summary statistics,
+not individual-level disease or clinical records. The phased 1000 Genomes
+reference genotypes were used solely to estimate ancestry-matched population
+linkage disequilibrium and were not linked to phenotype data.

@@ -152,9 +152,14 @@ Excluded:
 
 The original public data remain available from FinnGen, GTEx, the eQTL
 Catalogue, 1000 Genomes, GWAS Catalog, Open Targets, ChEMBL, and
-ClinicalTrials.gov. This repository retains the analysis code and aggregate
-outputs needed to audit and reproduce the reported results without
-redistributing restricted or very large source snapshots.
+ClinicalTrials.gov. Disease- and phenotype-association analyses use aggregate
+summary statistics; no individual-level disease or clinical records are used.
+The only individual-level data used by the workflow are publicly released,
+de-identified 1000 Genomes reference genotypes, used solely as an
+ancestry-matched population reference for linkage-disequilibrium estimation
+and not linked to phenotype or health records. This repository retains the
+analysis code and aggregate outputs needed to audit and reproduce the reported
+results without redistributing restricted or very large source snapshots.
 
 ## License
 

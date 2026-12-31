@@ -116,7 +116,11 @@ Rscript analysis/23_export_manuscript_figures_svg.R
 
 ## Notes
 
-- The scripts do not use individual-level data.
+- Disease- and phenotype-association scripts use aggregate summary statistics.
+  The only individual-level data used by the workflow are the publicly
+  released, de-identified 1000 Genomes reference genotypes, used solely to
+  estimate population linkage disequilibrium. No individual-level disease,
+  phenotype, or clinical records are used.
 - Some public endpoints are updated by their providers after publication.
   Use the URLs and checksums in the manifests to determine whether a current
   download still matches the frozen analysis snapshot.
